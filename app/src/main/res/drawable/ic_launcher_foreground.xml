@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- hati -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M54,78C54,78 32,65 32,48.5C32,41.5 37.5,36 44.2,36C48.4,36 52,38.2 54,41.6C56,38.2 59.6,36 63.8,36C70.5,36 76,41.5 76,48.5C76,65 54,78 54,78Z" />
+    <!-- janin kecil -->
+    <path android:fillColor="#F6BBA6"
+        android:pathData="M51,48m-5,0a5,5 0,1 1,10 0a5,5 0,1 1,-10 0" />
+    <path android:fillColor="#F6BBA6"
+        android:pathData="M49,55C53,52.5 60,53.5 60,59.5C60,64.5 55,66.5 51,65C48,63.8 46.8,58 49,55Z" />
+</vector>

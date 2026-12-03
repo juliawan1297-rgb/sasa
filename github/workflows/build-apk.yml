@@ -1,0 +1,49 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: android-actions/setup-android@v3
+
+      - uses: gradle/actions/setup-gradle@v4
+
+      - name: Salin halaman web terbaru (docs/index.html) ke dalam APK
+        run: cp docs/index.html app/src/main/assets/index.html
+
+      - name: Build APK
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleDebug --no-daemon
+
+      - name: Beri nama file APK
+        run: cp app/build/outputs/apk/debug/app-debug.apk KehamilanTasya.apk
+
+      - name: Simpan APK di halaman Actions
+        uses: actions/upload-artifact@v4
+        with:
+          name: KehamilanTasya-apk
+          path: KehamilanTasya.apk
+
+      - name: Lampirkan APK ke Release
+        if: github.event_name == 'release'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release upload "${{ github.event.release.tag_name }}" KehamilanTasya.apk --clobber

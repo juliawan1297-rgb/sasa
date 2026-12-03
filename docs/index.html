@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c2255c">
+<title>Panduan Kehamilan Istriku Tasya</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: lembut, jelas, menenangkan — seperti bidan yang sabar menjelaskan.
+   IDEA: Buku KIA merah muda yang hidup: halaman-halaman bertab yang terisi sendiri dari data ibu.
+   PICTURE: cincin 40 minggu kehamilan dengan minggu berjalan besar di tengah, tiga trimester sebagai busur.
+   COLOUR and TYPE: mawar KIA dominan, plum tua untuk teks, toska sebagai aksen "baik"; Plus Jakarta Sans.
+   LAYOUT: satu kolom tenang, kartu status berbaris, navigasi bawah seperti aplikasi Android. */
+:root{color-scheme:light dark;
+--bg:light-dark(#fff6f8,#170f13);--card:light-dark(#ffffff,#22171d);--ink:light-dark(#2b1520,#f7e8ee);--soft:light-dark(#76546a,#c7a8b8);
+--rose:light-dark(#c2255c,#ff6f9f);--rose2:light-dark(#fde3ec,#3a1a28);--teal:light-dark(#0b7a6f,#4fd1c0);--teal2:light-dark(#dcf4f0,#12302c);
+--amber:light-dark(#a35a00,#ffb547);--amber2:light-dark(#fff0d6,#3a2a10);--red:light-dark(#b42318,#ff7b6e);--red2:light-dark(#fde4e1,#3d1714);
+--line:light-dark(#f0d5df,#3a2630);--skin:light-dark(#f6bba6,#eaa58f);--skin2:light-dark(#e79c86,#c98069);--fluid:light-dark(#fff0f3,#3a1c29);--wall:light-dark(#f2a3bb,#7a2c49);--wallin:light-dark(#fbd3df,#5a2238);--plac:light-dark(#c63f69,#b43a66);--cord:light-dark(#f4c4d2,#c4718f);--plum:light-dark(#7a2148,#ffb3cd);--yolk:light-dark(#ffe7a6,#9c7b2c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2,h3{line-height:1.15;text-wrap:balance;margin:0 0 .4em}
+h1{font-size:clamp(28px,6vw,40px);font-weight:800}h2{font-size:22px;font-weight:800}h3{font-size:17px;font-weight:700}
+p{margin:.3em 0 .7em}
+a{color:var(--rose)}
+.wrap{max-width:860px;margin:0 auto;padding:20px max(4vw,16px)}
+header.top{position:relative;overflow:hidden;background:linear-gradient(135deg,#d6336c 0%,#a61e54 55%,#6e1640 100%);color:#fff;padding:20px max(4vw,16px) 26px}
+header.top .deco{position:absolute;right:-40px;top:-30px;width:220px;height:220px;opacity:.9;pointer-events:none}
+header.top .wrap{position:relative}
+header.top .wrap{padding:0}
+header.top p{margin:0;opacity:.92;font-size:15px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:clamp(18px,5vw,22px);line-height:1.2}
+.view{display:none}.view.on{display:block}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;margin:14px 0;box-shadow:0 1px 2px rgba(120,20,60,.05),0 10px 28px -16px rgba(150,20,70,.28)}
+.hero{background:linear-gradient(160deg,var(--card) 40%,var(--rose2))}
+.hero{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:22px;align-items:center}
+.ring{display:block;width:100%;max-width:260px;aspect-ratio:1;margin:0 auto 6px}
+.ring text{font-family:inherit}
+.kv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.kv div{background:var(--rose2);border-radius:12px;padding:10px 12px}
+.kv b{display:block;font-size:clamp(16px,4.6vw,19px)}
+.kv span{font-size:13px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+label{display:block;font-size:14px;font-weight:600;margin-bottom:4px}
+.hint{font-size:13px;color:var(--soft);font-weight:400}
+input,select,textarea{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:10px;padding:10px 12px;min-height:44px}
+input:focus,select:focus,textarea:focus,button:focus-visible,a:focus-visible{outline:3px solid var(--rose);outline-offset:1px}
+button{font:inherit;font-weight:700;min-height:44px;border-radius:12px;border:0;padding:10px 16px;background:var(--rose);color:#fff;cursor:pointer}
+button.ghost{background:transparent;color:var(--rose);border:1.5px solid var(--rose)}
+.st{border-radius:16px;padding:14px;border:1.5px solid var(--line);background:var(--card);box-shadow:0 8px 20px -16px rgba(150,20,70,.35)}
+.st .lab{font-size:13px;color:var(--soft);font-weight:600}
+.st .val{font-size:24px;font-weight:800;white-space:nowrap}
+.st .tag{display:inline-block;font-size:13px;font-weight:700;border-radius:99px;padding:2px 10px;margin:4px 0}
+.ok{border-color:var(--teal)}.ok .tag{background:var(--teal2);color:var(--teal)}
+.warn{border-color:var(--amber)}.warn .tag{background:var(--amber2);color:var(--amber)}
+.bad{border-color:var(--red)}.bad .tag{background:var(--red2);color:var(--red)}
+.na .tag{background:var(--rose2);color:var(--soft)}
+.st p{font-size:14px;margin:.3em 0 0}
+.alert{background:var(--red2);border:2px solid var(--red);color:var(--ink);border-radius:14px;padding:14px 16px;margin:14px 0}
+.alert b{color:var(--red)}
+.src{display:inline-block;font-size:12px;font-weight:700;text-decoration:none;background:var(--rose2);color:var(--rose);border-radius:6px;padding:0 6px;margin-left:2px;white-space:nowrap}
+.group{margin:18px 0}
+.group>h3{display:flex;gap:8px;align-items:center}
+.why{font-size:14px;color:var(--soft);margin-top:-4px}
+ul.items{list-style:none;padding:0;margin:8px 0}
+ul.items li{padding:10px 0 10px 28px;border-bottom:1px solid var(--line);position:relative}
+ul.items li:last-child{border-bottom:0}
+ul.items li::before{content:"";position:absolute;left:4px;top:17px;width:12px;height:12px;border-radius:50%;background:var(--teal)}
+ul.items.no li::before{background:var(--red);border-radius:3px}
+ul.items.do li::before{background:var(--amber);border-radius:2px;transform:rotate(45deg)}
+ul.items b{display:block}
+ul.items span{font-size:15px}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.sched{list-style:none;padding:0;margin:0}
+.sched li{display:grid;grid-template-columns:76px minmax(0,1fr);gap:14px;padding:12px 0;border-bottom:1px dashed var(--line)}
+.sched .t{font-size:22px;font-weight:800;color:var(--rose);white-space:nowrap;font-variant-numeric:tabular-nums}
+.sched .k{display:inline-block;font-size:12px;font-weight:700;border-radius:99px;padding:1px 8px;background:var(--rose2);color:var(--rose);margin-left:6px}
+.sched .k.obat{background:var(--amber2);color:var(--amber)}.sched .k.cek{background:var(--teal2);color:var(--teal)}
+.sched p{font-size:15px;margin:.2em 0}
+.chk{display:flex;gap:8px;align-items:center;font-size:14px;color:var(--soft)}
+.chk input{width:22px;height:22px;min-height:0}
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin:10px 0;padding:0 16px}
+summary{cursor:pointer;padding:14px 0;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:10px;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:22px;color:var(--rose);line-height:1}
+details[open] summary::after{content:"\2212"}
+summary small{display:block;font-weight:500;color:var(--soft);font-size:13px}
+dl{margin:0 0 14px}dt{font-weight:700;font-size:14px;color:var(--rose);margin-top:8px}dd{margin:0}
+.danger li::before{background:var(--red)}
+.tl{list-style:none;padding:0;margin:0;position:relative}
+.tl li{display:grid;grid-template-columns:118px minmax(0,1fr);gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.tl .d{font-weight:700;font-size:14px;white-space:nowrap}
+.tl .w{font-size:12px;color:var(--soft)}
+.tl li.past{opacity:.55}.tl li.now{background:var(--rose2);border-radius:10px;padding-inline:10px}
+.ans{white-space:pre-wrap;line-height:1.6}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.chips button{background:var(--rose2);color:var(--rose);font-weight:600;font-size:14px;padding:8px 12px}
+nav.bar{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(7,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav.bar a{display:flex;flex-direction:column;align-items:center;gap:2px;padding:8px 0;min-height:60px;font-size:11px;font-weight:600;color:var(--soft);text-decoration:none;text-align:center}
+nav.bar a svg{width:24px;height:24px}
+nav.bar a.on{color:var(--rose)}
+nav.bar a.on svg{background:var(--rose2);border-radius:10px;padding:3px;width:34px;margin:-3px 0}
+.note{font-size:13px;color:var(--soft)}
+.srclist li{margin:8px 0}.srclist li.hl{background:var(--rose2);border-radius:8px;padding:4px 8px}
+.size{display:flex;align-items:center;gap:12px;margin-top:12px;font-size:14px}
+.size .dot{flex:none;border-radius:50%;background:var(--rose);opacity:.85}
+.ringlink{display:block;text-decoration:none;color:var(--soft);text-align:center;font-size:13px;font-weight:600}
+.full{grid-column:1/-1}
+body:not(.native) .native-only{display:none!important}body.native .web-only{display:none!important}
+.perm{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.2);font-size:14px}.perm button{min-height:38px;padding:6px 12px;font-size:13px}
+.alcard{background:linear-gradient(150deg,#d6336c,#7a1846);color:#fff;border:0}
+.alcard .note,.alcard label,.alcard summary small{color:#ffe3ec}.alcard summary{color:#fff}.alcard summary::after{color:#fff}
+.alcard .clock{font-size:clamp(40px,11vw,56px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums;letter-spacing:-1px}
+.alcard button{background:#fff;color:#a61e54}.alcard button.ghost{background:transparent;color:#fff;border-color:#fff}
+.alcard input,.alcard select{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.4);color:#fff}
+.alcard select option{color:#2b1520}
+.alcard details{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25)}
+.alcard .chk{color:#fff;font-size:15px;min-height:36px}
+.alcard ol{margin:6px 0 12px;padding-left:20px;columns:2;column-gap:16px;font-size:14px}
+.alarm{position:fixed;inset:0;z-index:20;background:linear-gradient(160deg,#d6336c,#5c1236);color:#fff;display:flex;align-items:center;justify-content:center;padding:24px}
+.alarm[hidden]{display:none}
+.al-box{max-width:460px;width:100%;text-align:center}
+.al-ring{width:150px;height:150px;margin:0 auto 14px;border-radius:50%;border:6px solid rgba(255,255,255,.5);display:flex;align-items:center;justify-content:center;font-size:44px;font-weight:800;font-variant-numeric:tabular-nums}
+@media(prefers-reduced-motion:no-preference){.al-ring{animation:alp 1.4s ease-in-out infinite}@keyframes alp{50%{box-shadow:0 0 0 22px rgba(255,255,255,.12);transform:scale(1.04)}}}
+.al-kind{font-weight:700;opacity:.9}.alarm h2{font-size:28px;margin:6px 0}
+.al-say{font-size:17px;line-height:1.5;background:rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;margin:14px 0}
+.alarm ul{list-style:none;padding:0;margin:0;font-size:15px;opacity:.95}
+.al-btns{display:grid;gap:10px;margin-top:16px}.al-btns button{background:#fff;color:#a61e54;font-size:18px;min-height:54px}.al-btns button.ghost{background:transparent;color:#fff;border:1.5px solid #fff}
+body.alarming{overflow:hidden}
+#hdr-alarm{display:inline-block;margin-top:6px;font-size:13px;font-weight:700;background:rgba(255,255,255,.18);border-radius:99px;padding:2px 10px}
+#hdr-alarm:empty{display:none}
+.seg button{flex:1;background:transparent;color:var(--soft);font-size:14px;padding:10px 6px;border-radius:10px}
+.seg button.on{background:var(--card);color:var(--rose);box-shadow:0 2px 8px -4px rgba(150,20,70,.4)}
+.sched .k.susu{background:var(--teal2);color:var(--teal)}
+.sched li.mine{background:linear-gradient(90deg,var(--rose2),transparent 70%);border-radius:10px;padding-inline:8px}
+.item{margin:12px 0}.item .ans{margin-top:8px;font-size:15px}
+.mine-tag{display:inline-block;font-size:12px;font-weight:700;color:var(--rose);margin-left:6px}
+.tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.tiles a{display:flex;flex-direction:column;gap:6px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:12px;text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;line-height:1.25;min-height:88px;box-shadow:0 8px 20px -16px rgba(150,20,70,.35)}
+.tiles svg{width:30px;height:30px;flex:none}
+.jv{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:22px;align-items:center}
+.scene{width:100%;max-width:420px;aspect-ratio:1;margin:auto;display:block;border-radius:50%;background:radial-gradient(circle at 50% 45%,var(--wallin),transparent 70%)}
+.wk{font-size:clamp(46px,11vw,68px);font-weight:800;line-height:1;color:var(--rose);font-variant-numeric:tabular-nums}
+.wk small{font-size:18px;color:var(--soft);font-weight:700;margin-left:6px}
+.chip{display:inline-block;background:var(--rose);color:#fff;font-size:13px;font-weight:700;border-radius:99px;padding:3px 12px;margin:8px 0}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px 0 12px}
+.facts div{background:var(--rose2);border-radius:12px;padding:8px 10px}
+.facts b{display:block;font-size:17px;white-space:nowrap}.facts span{font-size:12.5px;color:var(--soft)}
+.jtext dt{color:var(--rose)}
+.ctrl{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:10px;align-items:center;margin-top:14px}
+.ctrl button{padding:0;font-size:22px;background:var(--rose2);color:var(--rose)}
+input[type=range]{accent-color:var(--rose);min-height:44px;padding:0;border:0;background:none}
+.ctrl2{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}.ctrl2 button{flex:1}
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:6px}
+.tri button{background:var(--rose2);color:var(--ink);text-align:left;font-weight:600;font-size:13.5px;line-height:1.35;padding:12px;border-radius:14px;min-height:0}
+.tri button b{display:block;font-size:15px;color:var(--rose)}
+.tri button.on{background:var(--rose);color:#fff}.tri button.on b{color:#fff}
+.fig{position:relative;height:230px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.seg{display:flex;gap:6px;background:var(--rose2);padding:4px;border-radius:14px;margin:4px 0 16px}
+.seg a{flex:1;text-align:center;padding:10px 6px;border-radius:10px;text-decoration:none;font-weight:700;color:var(--soft);font-size:14px;min-height:44px;display:flex;align-items:center;justify-content:center}
+.seg a.on{background:var(--card);color:var(--rose);box-shadow:0 2px 8px -4px rgba(150,20,70,.4)}
+@keyframes beat{50%{transform:scale(1.35)}}
+@media(prefers-reduced-motion:no-preference){.beat{transform-box:fill-box;transform-origin:center;animation:beat .85s ease-in-out infinite}.scene g.f{transition:opacity .3s}}
+@media(max-width:600px){.jv{grid-template-columns:minmax(0,1fr)}.tri button{font-size:12.5px;padding:10px}.tiles a{font-size:13px}}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}.grid,.cols{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:repeat(2,minmax(0,1fr))}.tl li{grid-template-columns:96px minmax(0,1fr)}}
+@media(min-width:601px){.grid3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:no-preference){.ring .prog{transition:stroke-dashoffset .8s ease}}
+</style>
+</head>
+<body>
+<header class="top"><svg class="deco" viewBox="0 0 220 220" aria-hidden="true"><circle cx="130" cy="100" r="90" fill="#fff" opacity=".08"/><circle cx="150" cy="80" r="56" fill="#fff" opacity=".08"/><path d="M120 70c22-8 46 6 50 30 5 26-14 48-38 50-17 1-28-9-27-22 1-10 10-16 19-14" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".22"/><circle cx="118" cy="62" r="17" fill="#fff" opacity=".22"/></svg><div class="wrap">
+  <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="#fff" opacity=".2"/><path d="M15 23s-8-4.6-8-10.2A4.3 4.3 0 0 1 15 10a4.3 4.3 0 0 1 8 2.8C23 18.4 15 23 15 23z" fill="#fff"/></svg>Panduan Kehamilan Istriku Tasya</div>
+  <p>Dari awal mengandung sampai melahirkan, disesuaikan dengan kondisi Tasya.</p>
+  <a href="#jadwal" id="hdr-alarm" style="color:#fff;text-decoration:none"></a>
+</div></header>
+
+<main class="wrap">
+
+<!-- BERANDA -->
+<section class="view" id="v-beranda">
+  <div id="danger"></div>
+  <div class="card hero">
+    <a class="ringlink" href="#janin" aria-label="Buka simulasi janin"><svg class="ring" id="ring" viewBox="0 0 260 260" role="img" aria-label="Usia kehamilan dan gambar janin"></svg>Ketuk untuk simulasi janin</a>
+    <div>
+      <h1 id="h-title">Usia kehamilan Anda</h1>
+      <div class="kv" id="kv"></div>
+      <div class="size" id="size"></div>
+    </div>
+  </div>
+
+  <div class="tiles">
+    <a href="#janin"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--rose2)"/><circle cx="12" cy="10.5" r="4.5" fill="var(--skin)"/><path d="M10 15c4-2 9 0 9 5 0 3-3 5-6 4" fill="none" stroke="var(--skin)" stroke-width="4" stroke-linecap="round"/></svg>Simulasi perkembangan janin</a>
+    <a href="#keluhan"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--red2)"/><path d="M15 8l7 13H8z" fill="none" stroke="var(--red)" stroke-width="2" stroke-linejoin="round"/><path d="M15 13v4" stroke="var(--red)" stroke-width="2" stroke-linecap="round"/></svg>Tanda bahaya kehamilan</a>
+    <a href="#catat"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="14" fill="var(--teal2)"/><rect x="8.5" y="9" width="13" height="12" rx="2" fill="none" stroke="var(--teal)" stroke-width="2"/><path d="M8.5 13h13" stroke="var(--teal)" stroke-width="2"/></svg>Catat susu, obat, makanan</a>
+  </div>
+
+  <div class="card">
+    <h2>Data ibu hamil</h2>
+    <p class="note" id="sample-note">Contoh data sudah terisi agar Anda bisa melihat cara kerjanya. Ganti dengan data dari Buku KIA Anda; data hanya tersimpan di HP ini.</p>
+    <form id="form" class="grid" autocomplete="off">
+      <div><label for="f-hpht">Hari pertama haid terakhir (HPHT)</label><input type="date" id="f-hpht"></div>
+      <div><label for="f-hpl">HPL dari USG <span class="hint">(boleh kosong; bila diisi, dipakai)</span></label><input type="date" id="f-hpl"></div>
+      <div><label for="f-usia">Usia ibu <span class="hint">tahun</span></label><input type="number" inputmode="numeric" id="f-usia" min="12" max="55"></div>
+      <div><label for="f-tb">Tinggi badan <span class="hint">cm</span></label><input type="number" inputmode="decimal" id="f-tb" min="120" max="200"></div>
+      <div><label for="f-bb0">Berat sebelum hamil <span class="hint">kg</span></label><input type="number" inputmode="decimal" step="0.1" id="f-bb0"></div>
+      <div><label for="f-bb">Berat sekarang <span class="hint">kg</span></label><input type="number" inputmode="decimal" step="0.1" id="f-bb"></div>
+      <div><label for="f-lila">Lingkar lengan atas (LiLA) <span class="hint">cm</span></label><input type="number" inputmode="decimal" step="0.1" id="f-lila"></div>
+      <div><label for="f-hb">Hemoglobin (Hb) <span class="hint">g/dL</span></label><input type="number" inputmode="decimal" step="0.1" id="f-hb"></div>
+      <div><label for="f-sis">Tekanan darah atas (sistolik) <span class="hint">mmHg</span></label><input type="number" inputmode="numeric" id="f-sis"></div>
+      <div><label for="f-dia">Tekanan darah bawah (diastolik) <span class="hint">mmHg</span></label><input type="number" inputmode="numeric" id="f-dia"></div>
+      <div><label for="f-gdp">Gula darah puasa <span class="hint">mg/dL, boleh kosong</span></label><input type="number" inputmode="numeric" id="f-gdp"></div>
+      <div><label for="f-rh">Rhesus darah</label><select id="f-rh"><option value="">Belum tahu</option><option value="+">Positif</option><option value="-">Negatif</option></select></div>
+    </form>
+    <p style="margin-top:14px"><button type="button" class="ghost" id="clear">Kosongkan data</button></p>
+  </div>
+
+  <h2 style="margin-top:24px">Status kesehatan Anda</h2>
+  <p class="note">Hijau = sesuai standar, kuning = perlu perhatian, merah = segera periksa ke bidan/dokter. Sumber tiap batas ditandai kode, ketuk untuk melihat.</p>
+  <div class="grid grid3" id="status"></div>
+
+  <div class="card">
+    <h2>Kalender pemeriksaan (ANC)</h2>
+    <p class="note">Dihitung dari HPHT. Periksa minimal 6 kali; 2 di antaranya oleh dokter dengan USG <a class="src" href="#sumber" data-s="S1">S1</a><a class="src" href="#sumber" data-s="S2">S2</a></p>
+    <ul class="tl" id="cal"></ul>
+  </div>
+</section>
+
+<!-- JANIN -->
+<section class="view" id="v-janin">
+  <h1>Perkembangan janin minggu demi minggu</h1>
+  <p>Geser untuk melihat bagaimana janin tumbuh di dalam rahim dari minggu ke-4 sampai ke-40, atau tekan Putar simulasi. Gambar adalah ilustrasi sederhana, bukan ukuran sebenarnya.</p>
+  <div class="card">
+    <div class="jv">
+      <svg class="scene" id="scene" viewBox="0 0 300 300" role="img" aria-label="Ilustrasi janin di dalam rahim"></svg>
+      <div>
+        <div class="wk" id="j-wk"></div>
+        <span class="chip" id="j-tri"></span>
+        <div class="facts" id="j-facts"></div>
+        <dl class="jtext" id="j-text"></dl>
+      </div>
+    </div>
+    <div class="ctrl"><button type="button" id="j-prev" aria-label="Minggu sebelumnya">&#8249;</button><input type="range" id="j-range" min="4" max="40" step="1" aria-label="Pilih minggu kehamilan"><button type="button" id="j-next" aria-label="Minggu berikutnya">&#8250;</button></div>
+    <div class="ctrl2"><button type="button" id="j-play">Putar simulasi</button><button type="button" class="ghost" id="j-me">Minggu saya</button></div>
+  </div>
+  <h2>Tiga trimester</h2>
+  <div class="tri" id="j-tris">
+    <button type="button" data-w="8"><b>Trimester I</b>0–13 minggu. Semua organ dibentuk; masa paling rawan obat dan infeksi.</button>
+    <button type="button" data-w="20"><b>Trimester II</b>14–27 minggu. Tumbuh pesat, gerakan mulai terasa, paru mulai matang.</button>
+    <button type="button" data-w="34"><b>Trimester III</b>28–40 minggu. Menambah berat, kepala turun ke panggul.</button>
+  </div>
+  <div class="card">
+    <h3>Berat janin naik paling cepat di trimester III</h3>
+    <p class="note">Taksiran berat janin rata-rata (persentil 50) per minggu <a class="src" href="#sumber" data-s="S17">S17</a></p>
+    <div class="fig" id="j-fig"><svg id="j-chart" role="img" aria-label="Grafik berat janin per minggu"></svg></div>
+  </div>
+</section>
+
+<!-- RENCANA -->
+<section class="view" id="v-rencana">
+  <h1>Apa yang dikonsumsi dan dihindari</h1>
+  <p id="r-lead">Anjuran di bawah disusun otomatis dari data Anda. Bagian pertama berlaku untuk semua ibu hamil; bagian berikutnya muncul karena ada nilai yang di bawah atau di atas standar.</p>
+  <div id="rencana-list"></div>
+</section>
+
+<!-- CATAT -->
+<section class="view" id="v-catat">
+  <h1>Catat susu, obat, dan makanan</h1>
+  <p>Masukkan susu yang diminum, obat atau suplemen dari bidan/dokter, dan makanan yang akan dimakan. Aplikasi langsung memberi penilaian beserta sumbernya, lalu menyusun jadwal minum dan makan secara otomatis.</p>
+  <div class="seg" id="c-type" role="tablist"><button type="button" data-t="susu" class="on">Susu</button><button type="button" data-t="obat">Obat &amp; suplemen</button><button type="button" data-t="makan">Makanan</button></div>
+  <form id="c-form" class="card grid" autocomplete="off">
+    <div class="full"><label for="c-name">Nama</label><input id="c-name" list="c-list" required><datalist id="c-list"></datalist></div>
+    <div data-for="susu obat"><label for="c-dose">Takaran / dosis</label><input id="c-dose"></div>
+    <div data-for="susu obat"><label for="c-freq">Berapa kali sehari</label><select id="c-freq"><option value="1">1 kali</option><option value="2">2 kali</option><option value="3">3 kali</option><option value="4">4 kali</option><option value="prn">Hanya bila perlu</option></select></div>
+    <div data-for="obat"><label for="c-meal">Aturan minum</label><select id="c-meal"><option value="bebas">Tidak ada aturan khusus</option><option value="sesudah">Sesudah makan</option><option value="sebelum">Sebelum makan</option><option value="bersama">Bersama makan</option><option value="kosong">Saat perut kosong</option><option value="malam">Malam sebelum tidur</option></select></div>
+    <div data-for="obat"><label for="c-by">Dianjurkan oleh</label><select id="c-by"><option value="dokter">Dokter</option><option value="bidan">Bidan</option><option value="sendiri">Inisiatif sendiri / belum ditanyakan</option></select></div>
+    <div data-for="obat"><label for="c-days">Lama minum <span class="hint">hari, kosongkan bila terus-menerus</span></label><input id="c-days" type="number" inputmode="numeric" min="1"></div>
+    <div data-for="makan"><label for="c-slot">Kapan dimakan</label><select id="c-slot"><option value="sarapan">Sarapan</option><option value="selpagi">Selingan pagi</option><option value="siang">Makan siang</option><option value="selsore">Selingan sore</option><option value="malam">Makan malam</option><option value="selmalam">Selingan malam</option></select></div>
+    <div data-for="makan"><label for="c-rep">Ulangi</label><select id="c-rep"><option value="harian">Setiap hari</option><option value="sekali">Hari ini saja</option></select></div>
+    <div class="full"><button type="submit" style="width:100%">Tambah dan atur jadwal</button></div>
+  </form>
+  <div id="c-result"></div>
+  <details class="card"><summary><span>Jam harian saya<small>Jadwal otomatis mengikuti jam bangun, makan, dan tidur Anda</small></span></summary>
+    <div class="grid" style="padding-bottom:16px">
+      <div><label for="jam-bangun">Bangun</label><input type="time" id="jam-bangun"></div>
+      <div><label for="jam-sarapan">Sarapan</label><input type="time" id="jam-sarapan"></div>
+      <div><label for="jam-siang">Makan siang</label><input type="time" id="jam-siang"></div>
+      <div><label for="jam-malam">Makan malam</label><input type="time" id="jam-malam"></div>
+      <div><label for="jam-tidur">Tidur</label><input type="time" id="jam-tidur"></div>
+      <div style="align-self:end"><button type="button" class="ghost" id="jam-reset" style="width:100%">Kembalikan jam bawaan</button></div>
+    </div>
+  </details>
+  <h2>Daftar konsumsi saya</h2>
+  <p class="note">Penilaian bersifat edukasi. Obat resep tetap diminum sesuai petunjuk bidan/dokter. <a href="#jadwal">Lihat jadwal otomatis</a></p>
+  <div id="c-items"></div>
+</section>
+
+<!-- JADWAL -->
+<section class="view" id="v-jadwal">
+  <h1>Jadwal harian Anda</h1>
+  <p id="j-lead"></p>
+  <div class="card alcard" id="al-card">
+    <div class="grid" style="align-items:end">
+      <div><div class="note">Jam di HP Anda</div><div class="clock" id="al-now">--:--:--</div><div class="note" id="al-tz"></div></div>
+      <div><button type="button" id="al-toggle" style="width:100%">Aktifkan alarm suara</button><p class="note" id="al-next" style="margin:8px 0 0"></p></div>
+    </div>
+    <p class="note" style="margin-top:12px">Saat jadwal tiba, aplikasi membunyikan nada, bergetar, dan suara wanita menyebutkan pengingatnya, misalnya: <i>"Tasya, waktunya minum susu ibu hamil. Sekarang sudah jam sembilan lewat tiga puluh menit pagi."</i> Waktu diambil dari jam HP Anda.</p>
+    <details><summary><span>Pengaturan alarm<small>Sapaan, suara, kategori, ingatkan lebih awal</small></span></summary>
+      <div class="grid" style="padding-bottom:14px">
+        <div><label for="al-name">Sapaan</label><input id="al-name" maxlength="30" placeholder="Tasya"></div>
+        <div><label for="al-lead">Ingatkan</label><select id="al-lead"><option value="0">Tepat waktu</option><option value="5">5 menit sebelumnya</option><option value="10">10 menit sebelumnya</option><option value="15">15 menit sebelumnya</option></select></div>
+        <div class="full"><label for="al-voice">Suara</label><select id="al-voice"></select><p class="note" id="al-voice-note" style="margin:6px 0 0"></p></div>
+        <div><label for="al-rate">Kecepatan bicara</label><select id="al-rate"><option value="0.8">Pelan</option><option value="0.95">Normal</option><option value="1.1">Cepat</option></select></div>
+        <div><label class="chk"><input type="checkbox" id="al-sw-voice"> Suara bicara</label><label class="chk"><input type="checkbox" id="al-sw-chime"> Nada alarm</label><label class="chk"><input type="checkbox" id="al-sw-vib"> Getar</label><label class="chk"><input type="checkbox" id="al-sw-repeat"> Ulangi tiap 1 menit (maks. 2×)</label></div>
+        <div class="full"><div class="note">Bunyikan alarm untuk</div>
+          <label class="chk"><input type="checkbox" id="alc-obat"> Obat dan suplemen</label><label class="chk"><input type="checkbox" id="alc-susu"> Susu</label><label class="chk"><input type="checkbox" id="alc-makan"> Makan dan selingan</label><label class="chk"><input type="checkbox" id="alc-aktivitas"> Aktivitas (bangun, jalan kaki, istirahat, tidur)</label><label class="chk"><input type="checkbox" id="alc-cek"> Cek (gerakan janin, gula darah)</label></div>
+        <div class="full ctrl2"><button type="button" id="al-test">Coba alarm sekarang</button><button type="button" class="ghost web-only" id="al-wake">Jaga layar tetap menyala</button></div>
+        <p class="note full" id="al-wake-note" style="margin:0"></p>
+      </div>
+    </details>
+    <details class="native-only" open><summary><span>Izin alarm Android<small id="nat-sum"></small></span></summary>
+      <p class="note">Alarm aplikasi Android tetap berbunyi dan bersuara walau HP terkunci atau aplikasi ditutup. Pastikan semua izin di bawah sudah hijau.</p>
+      <div id="nat-perm"></div><p style="height:8px"></p>
+    </details>
+    <details class="web-only"><summary><span>Agar alarm tetap berbunyi<small id="al-count"></small></span></summary>
+      <p class="note">Alarm suara ini hanya berbunyi selama aplikasi terbuka di layar HP. Bila layar terkunci atau Anda pindah ke aplikasi lain, browser menghentikannya. Saat aplikasi dibuka lagi, pengingat yang terlewat dalam 60 menit terakhir langsung diumumkan.</p>
+      <p class="note">Untuk pengingat saat HP terkunci, pasang juga alarm di aplikasi Jam bawaan HP dengan jam-jam berikut:</p>
+      <ol id="al-list-all"></ol>
+      <button type="button" class="ghost" id="al-copy">Salin daftar jam alarm</button>
+      <p style="height:10px"></p>
+    </details>
+  </div>
+  <div class="card"><ul class="sched" id="sched"></ul></div>
+  <p class="note" id="j-prn"></p>
+  <p class="note">Baris bertanda "dari catatan Anda" berasal dari menu Catat. Tablet tambah darah dosis ganda, kalsium, dan obat hanya diminum bila diresepkan bidan atau dokter. Centang tersimpan untuk hari ini saja. <a href="#catat">Tambah susu, obat, atau makanan</a></p>
+</section>
+
+<!-- PENYAKIT -->
+<section class="view" id="v-penyakit">
+  <div class="seg"><a href="#penyakit" class="on">Penyakit menular</a><a href="#keluhan">Keluhan &amp; bahaya</a></div>
+  <h1>Penyakit menular bagi calon bayi</h1>
+  <p>Infeksi bisa menular dari ibu ke bayi lewat plasenta saat hamil, lewat jalan lahir saat persalinan, atau setelah lahir. Setiap ibu hamil di Indonesia wajib diperiksa HIV, sifilis, dan hepatitis B pada kunjungan pertama (Triple Eliminasi) <a class="src" href="#sumber" data-s="S5">S5</a>. Bila ketahuan sejak awal dan diobati, penularan ke bayi bisa dicegah.</p>
+  <input type="search" id="p-q" placeholder="Cari penyakit, misalnya: kucing, campak, hepatitis" aria-label="Cari penyakit">
+  <div id="penyakit-list"></div>
+</section>
+
+<!-- KELUHAN -->
+<section class="view" id="v-keluhan">
+  <div class="seg"><a href="#penyakit">Penyakit menular</a><a href="#keluhan" class="on">Keluhan &amp; bahaya</a></div>
+  <h1>Keluhan dan tanda bahaya</h1>
+  <div class="alert"><b>Segera ke Puskesmas, bidan, atau rumah sakit bila mengalami:</b>
+    <ul class="items danger" id="bahaya" style="margin:6px 0 0"></ul>
+  </div>
+  <h2>Keluhan ringan yang sering terjadi</h2>
+  <div id="keluhan-list"></div>
+</section>
+
+<!-- TANYA -->
+<section class="view" id="v-tanya">
+  <h1>Tanya seputar kehamilan</h1>
+  <p>Tulis keluhan atau pertanyaan Anda. Aplikasi mencari jawaban di panduan ini lebih dulu, lalu asisten menjelaskan sesuai data Anda, lengkap dengan sumbernya.</p>
+  <form id="ask" class="card">
+    <label for="q">Pertanyaan</label>
+    <textarea id="q" rows="3" placeholder="Contoh: Hb saya 9,8, apa yang harus saya makan?"></textarea>
+    <div class="chips" id="qchips"></div>
+    <button type="submit" id="ask-btn">Tanyakan</button>
+  </form>
+  <div id="ai-box" class="card" hidden><h3>Jawaban asisten</h3><div class="ans" id="ai"></div><p class="note">Jawaban asisten bersifat edukasi dan bisa keliru. Untuk keputusan pengobatan, tanyakan bidan atau dokter Anda.</p></div>
+  <div id="local"></div>
+</section>
+
+<!-- SUMBER -->
+<section class="view" id="v-sumber">
+  <h1>Sumber</h1>
+  <p>Semua batas normal, anjuran makanan, dan jadwal di aplikasi ini mengikuti pedoman berikut. Tautan tersedia untuk halaman yang sudah diperiksa; pedoman lain disebut dengan nama dan nomornya agar bisa dicari.</p>
+  <ol class="srclist" id="srclist"></ol>
+  <p class="note">Aplikasi ini adalah alat edukasi dan tidak menggantikan pemeriksaan oleh bidan atau dokter spesialis kandungan.</p>
+</section>
+</main>
+
+<div class="alarm" id="alarm" hidden role="alertdialog" aria-modal="true" aria-labelledby="al-title">
+  <div class="al-box">
+    <div class="al-ring" id="al-clock"></div>
+    <div class="al-kind" id="al-kind"></div>
+    <h2 id="al-title"></h2>
+    <ul id="al-list"></ul>
+    <p class="al-say" id="al-say"></p>
+    <div class="al-btns"><button type="button" id="al-done">Sudah saya lakukan</button><button type="button" class="ghost" id="al-snooze">Ingatkan lagi 10 menit</button><button type="button" class="ghost" id="al-close">Tutup</button></div>
+  </div>
+</div>
+
+<nav class="bar" aria-label="Menu">
+  <a href="#beranda" data-v="beranda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/></svg>Utama</a>
+  <a href="#janin" data-v="janin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="10" cy="9" r="2.5"/><path d="M9 13c3-1 6 0 6 3 0 2-2 3-4 2"/></svg>Janin</a>
+  <a href="#rencana" data-v="rencana"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 12h16M6 12a6 6 0 0 0 12 0"/><path d="M9 5c0 2 2 2 2 4M14 4c0 2 2 2 2 4"/></svg>Makan</a>
+  <a href="#catat" data-v="catat"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM12 11v6M9 14h6"/></svg>Catat</a>
+  <a href="#jadwal" data-v="jadwal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Jadwal</a>
+  <a href="#penyakit" data-v="penyakit keluhan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3l7 3v6c0 4-3 7-7 9-4-2-7-5-7-9V6z"/><path d="M12 9v4M12 16v.3"/></svg>Info</a>
+  <a href="#tanya" data-v="tanya"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5h16v11H9l-5 4z"/><path d="M10 9.5a2 2 0 1 1 2.5 1.9c-.4.2-.5.5-.5.9M12 14v.3"/></svg>Tanya</a>
+</nav>
+
+<script>
+{
+/* ---------- SUMBER ---------- */
+const SRC = {
+ S1:{t:'Kementerian Kesehatan RI. Turunkan Angka Kematian Ibu melalui Deteksi Dini dengan Pemenuhan USG di Puskesmas (ANC minimal 6 kali, 2 kali oleh dokter dengan USG).',u:'https://www.kemkes.go.id/id/turunkan-angka-kematian-ibu-melalui-deteksi-dini-dengan-pemenuhan-usg-di-puskesmas'},
+ S2:{t:'Regulasi Kemenkes RI (Permenkes 21/2021 dan turunannya): ANC paling sedikit 6 kali — 1 kali trimester I, 2 kali trimester II, 3 kali trimester III; minimal 2 kali oleh dokter dengan USG.',u:'https://regulasi.bkpk.kemkes.go.id/detail/f997e159-1de0-49ba-9e7c-c35d2a3bfb85/unduh'},
+ S3:{t:'Kementerian Kesehatan RI. Buku Kesehatan Ibu dan Anak (Buku KIA): tanda bahaya, LiLA < 23,5 cm = KEK, TTD minimal 90 tablet, standar 10T, kunjungan nifas.'},
+ S4:{t:'Permenkes No. 28 Tahun 2019 tentang Angka Kecukupan Gizi (AKG) bagi Masyarakat Indonesia: tambahan energi, protein, besi, folat, kalsium, iodium untuk ibu hamil dan menyusui.'},
+ S5:{t:'Permenkes No. 52 Tahun 2017 tentang Eliminasi Penularan HIV, Sifilis, dan Hepatitis B dari Ibu ke Anak (Triple Eliminasi).'},
+ S6:{t:'WHO (2016). WHO Recommendations on Antenatal Care for a Positive Pregnancy Experience: suplemen besi 30–60 mg + asam folat 400 mcg harian, kafein, gizi, minimal 8 kontak.'},
+ S7:{t:'WHO. Haemoglobin concentrations for the diagnosis of anaemia and assessment of severity: ibu hamil anemia bila Hb < 11 g/dL; ringan 10–10,9; sedang 7–9,9; berat < 7.'},
+ S8:{t:'Institute of Medicine (2009). Weight Gain During Pregnancy: Reexamining the Guidelines — target kenaikan berat badan menurut IMT sebelum hamil.'},
+ S9:{t:'ACOG (American College of Obstetricians and Gynecologists) Practice Bulletins: No. 233 Anemia in Pregnancy; No. 222 Gestational Hypertension and Preeclampsia; No. 190 Gestational Diabetes; No. 189 Nausea and Vomiting of Pregnancy; panduan infeksi perinatal dan aktivitas fisik saat hamil.'},
+ S10:{t:'WHO (2018). Intrapartum Care for a Positive Childbirth Experience: tahapan persalinan, fase aktif dari pembukaan 5 cm.'},
+ S11:{t:'WHO (2013, diperbarui 2020). Calcium supplementation during pregnancy for the prevention of pre-eclampsia: 1,5–2 g kalsium per hari dibagi 3 dosis bagi ibu dengan asupan kalsium rendah, berjarak dari suplemen besi.'},
+ S12:{t:'FDA/EPA (2021). Advice About Eating Fish; dan CDC. Listeria and Pregnancy: ikan tinggi merkuri dan makanan berisiko Listeria yang perlu dihindari.'},
+ S13:{t:'IADPSG (2010) / ADA Standards of Care: diagnosis diabetes gestasional dengan TTGO 75 g — puasa ≥ 92, 1 jam ≥ 180, 2 jam ≥ 153 mg/dL; gula puasa ≥ 126 mg/dL mengarah diabetes nyata.'},
+ S14:{t:'POGI. Pedoman Nasional Pelayanan Kedokteran (PNPK) Diagnosis dan Tata Laksana Preeklampsia: hipertensi ≥ 140/90 mmHg, berat ≥ 160/110 mmHg, aspirin dosis rendah untuk ibu risiko tinggi.'},
+ S15:{t:'WHO / CDC / RCOG: panduan infeksi TORCH, varisela, parvovirus, GBS, dan imunisasi ibu hamil (Td/Tdap, influenza).'},
+ S18:{t:'ACOG Practice Bulletin No. 223 Thyroid Disease in Pregnancy (2020) dan label obat levotiroksin: diminum saat perut kosong 30–60 menit sebelum sarapan, berjarak 4 jam dari zat besi dan kalsium.'},
+ S19:{t:'Peringatan keamanan obat FDA dan label obat BPOM: NSAID (ibuprofen, asam mefenamat, dll.) dihindari mulai 20 minggu (FDA 2020); ACE inhibitor/ARB, isotretinoin, warfarin, asam valproat, tetrasiklin, metotreksat, dan misoprostol berisiko bagi janin; obat cacing dihindari di trimester I (WHO).'},
+ S16:{t:'ACOG. How Your Fetus Grows During Pregnancy (FAQ156); Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology — tahapan perkembangan embrio dan janin per minggu, panjang rata-rata janin.'},
+ S17:{t:'Hadlock FP, Harrist RB, Martinez-Poyer J (1991). In utero analysis of fetal growth: a sonographic weight standard. Radiology 181:129–133 — taksiran berat janin persentil 50 per minggu.'}
+};
+const c = (...ids) => ids.map(i => `<a class="src" href="#sumber" data-s="${i}">${i}</a>`).join('');
+const esc = s => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+/* ---------- DATA PENYAKIT ---------- */
+const DIS = [
+ {n:'HIV',a:'Triple Eliminasi · wajib diperiksa',k:'hiv aids',jalur:'Saat hamil, saat persalinan, dan lewat ASI.',risiko:'Tanpa pencegahan 15–45% bayi tertular dan membawa HIV seumur hidup.',cegah:'Tes HIV pada kunjungan pertama. Setia pada pasangan, kondom bila pasangan berisiko.',obat:'Obat ARV untuk ibu sejak terdiagnosis dan diminum seumur hidup. Bayi diberi ARV pencegahan dan tes HIV dini. Cara lahir dan menyusui diputuskan bersama dokter. Dengan ARV, risiko turun di bawah 2%.',s:['S5','S15']},
+ {n:'Sifilis (raja singa)',a:'Triple Eliminasi · wajib diperiksa',k:'sifilis raja singa kelamin luka',jalur:'Menembus plasenta selama hamil.',risiko:'Keguguran, bayi lahir mati, prematur, dan sifilis bawaan (kelainan tulang, hati, kulit, otak, tuli, buta).',cegah:'Tes sifilis pada kunjungan pertama; pasangan juga diperiksa.',obat:'Suntikan penisilin (benzatin penisilin G) oleh tenaga kesehatan; paling melindungi bayi bila diberikan lebih dari 30 hari sebelum persalinan. Pasangan harus ikut diobati.',s:['S5','S15']},
+ {n:'Hepatitis B',a:'Triple Eliminasi · wajib diperiksa',k:'hepatitis b hati kuning hbsag',jalur:'Terutama saat persalinan.',risiko:'70–90% bayi tertular bila ibu HBeAg positif; 9 dari 10 bayi yang tertular menjadi hepatitis kronis, berisiko sirosis dan kanker hati saat dewasa.',cegah:'Tes HBsAg pada kunjungan pertama. Bayi mendapat vaksin HB0 dan imunoglobulin HBIG kurang dari 24 jam setelah lahir (sebaiknya < 12 jam).',obat:'Ibu dengan virus tinggi diberi obat tenofovir mulai 24–28 minggu sesuai dokter. Ibu tetap boleh menyusui.',s:['S5','S15']},
+ {n:'Toksoplasmosis',a:'TORCH · dari kucing dan daging mentah',k:'toksoplasma kucing daging mentah sate torch tanah',jalur:'Ibu tertular dari kotoran kucing, tanah, daging mentah/setengah matang, sayur tidak dicuci; lalu menembus plasenta.',risiko:'Paling berat bila tertular di awal kehamilan: hidrosefalus, pengapuran otak, radang mata hingga buta, kejang.',cegah:'Masak daging sampai matang, cuci sayur dan buah, pakai sarung tangan saat berkebun, minta orang lain membersihkan kotoran kucing. Kucing tidak perlu dibuang.',obat:'Spiramisin bila ibu baru tertular; obat lain bila janin terbukti terinfeksi. Hasil IgG positif + IgM negatif artinya infeksi lama dan ibu sudah kebal.',s:['S15']},
+ {n:'Rubella (campak Jerman)',a:'TORCH · cegah dengan vaksin sebelum hamil',k:'rubella campak jerman ruam torch',jalur:'Percikan napas penderita; menembus plasenta.',risiko:'Infeksi sebelum 12 minggu menyebabkan sindrom rubella bawaan pada hingga 85% janin: katarak, tuli, kelainan jantung, kepala kecil.',cegah:'Vaksin MR sebelum hamil, lalu tunda hamil 1 bulan. Vaksin ini tidak boleh diberikan saat hamil. Hindari kontak dengan orang yang demam dan ruam.',obat:'Tidak ada obat antivirus; segera lapor bidan/dokter bila kontak dengan penderita.',s:['S15']},
+ {n:'Cytomegalovirus (CMV)',a:'TORCH · infeksi bawaan tersering',k:'cmv sitomegalovirus balita air liur popok torch tuli',jalur:'Air liur dan urin balita, hubungan seksual; menembus plasenta.',risiko:'Tuli bawaan, kepala kecil, gangguan perkembangan, janin kecil.',cegah:'Cuci tangan setelah mengganti popok atau menyentuh air liur anak; jangan berbagi sendok/gelas dengan balita; jangan mencium bibir balita.',obat:'Belum ada vaksin. Pemantauan USG oleh Sp.OG.',s:['S15']},
+ {n:'Herpes kelamin (HSV)',a:'TORCH · menular saat persalinan',k:'herpes kelamin luka lepuh hsv',jalur:'Kontak dengan luka di jalan lahir saat persalinan.',risiko:'Herpes bayi baru lahir yang menyerang kulit, mata, otak; berbahaya. Risiko tertinggi bila infeksi pertama terjadi menjelang persalinan.',cegah:'Beri tahu dokter bila pernah herpes; hindari hubungan seksual dengan pasangan yang sedang kambuh.',obat:'Asiklovir/valasiklovir mulai 36 minggu. Operasi caesar bila ada luka aktif saat persalinan.',s:['S9','S15']},
+ {n:'Cacar air (varisela)',a:'Lain-lain',k:'cacar air varisela ruam bintil',jalur:'Udara dan kontak cairan bintil.',risiko:'Sebelum 20 minggu: cacat kulit, anggota gerak, mata, otak. Menjelang persalinan: cacar berat pada bayi. Ibu juga berisiko radang paru.',cegah:'Vaksin sebelum hamil. Bila belum pernah cacar dan kontak penderita, segera ke dokter (dalam 10 hari) untuk imunoglobulin atau obat.',obat:'Asiklovir sesuai dokter.',s:['S15']},
+ {n:'Parvovirus B19 ("pipi tertampar")',a:'Lain-lain',k:'parvovirus pipi merah ruam anak',jalur:'Percikan napas, sering dari anak usia sekolah.',risiko:'Anemia berat dan penumpukan cairan pada janin (hidrops), keguguran, terutama sebelum 20 minggu.',cegah:'Cuci tangan, hindari anak yang sedang sakit.',obat:'Pemantauan USG; transfusi darah janin bila perlu di rumah sakit rujukan.',s:['S15']},
+ {n:'Listeriosis',a:'Dari makanan',k:'listeria susu mentah keju sosis makanan',jalur:'Susu tidak dipasteurisasi, keju lunak, sosis/daging olahan dingin, makanan sisa di kulkas.',risiko:'Keguguran, lahir mati, prematur, infeksi darah dan otak bayi.',cegah:'Hanya susu pasteurisasi/UHT, panaskan ulang makanan sampai mengepul, hindari keju lunak dan daging olahan dingin.',obat:'Antibiotik (ampisilin) oleh dokter.',s:['S12']},
+ {n:'Malaria',a:'Daerah endemis',k:'malaria nyamuk demam menggigil papua ntt',jalur:'Gigitan nyamuk Anopheles; parasit dapat menginfeksi plasenta.',risiko:'Anemia berat ibu, bayi berat lahir rendah, prematur, keguguran.',cegah:'Di daerah endemis: tes malaria saat kunjungan pertama, tidur dalam kelambu berinsektisida.',obat:'Obat antimalaria yang aman untuk ibu hamil sesuai pedoman, diresepkan tenaga kesehatan.',s:['S3','S15']},
+ {n:'Tuberkulosis (TBC)',a:'Lain-lain',k:'tbc tb batuk lama paru',jalur:'Udara; bayi paling sering tertular setelah lahir.',risiko:'Prematur, bayi kecil; TB bawaan jarang.',cegah:'Periksa bila batuk lebih dari 2 minggu, demam, keringat malam, berat badan turun.',obat:'Obat TB standar aman dan wajib diteruskan sampai tuntas. Bayi diberi pencegahan sesuai dokter anak.',s:['S15']},
+ {n:'Streptococcus grup B (GBS)',a:'Lain-lain',k:'gbs streptokokus bakteri vagina',jalur:'Bakteri di vagina/rektum ibu, menular saat persalinan.',risiko:'Infeksi darah, radang paru, radang selaput otak bayi baru lahir.',cegah:'Tes usap pada 36–37 minggu bila tersedia di rumah sakit Anda.',obat:'Antibiotik penisilin lewat infus saat persalinan bila positif.',s:['S9','S15']},
+ {n:'Infeksi saluran kemih',a:'Lain-lain',k:'isk anyang anyangan kencing nyeri saluran kemih',jalur:'Bukan menular ke bayi, tetapi memicu persalinan prematur.',risiko:'Infeksi ginjal ibu, persalinan prematur, bayi kecil.',cegah:'Banyak minum air, jangan menahan kencing, bersihkan dari depan ke belakang.',obat:'Antibiotik yang aman untuk ibu hamil dari dokter, juga bila tanpa gejala tetapi kultur urin positif.',s:['S6','S9']},
+ {n:'Hepatitis C',a:'Lain-lain',k:'hepatitis c narkoba suntik transfusi',jalur:'Saat hamil/persalinan; sekitar 5% bayi tertular.',risiko:'Hepatitis kronis pada anak.',cegah:'Tes bila pernah memakai narkoba suntik, transfusi, atau HIV positif.',obat:'Ibu diobati setelah melahirkan; bayi diperiksa setelah 18 bulan. Ibu boleh menyusui bila puting tidak luka.',s:['S15']},
+ {n:'Demam berdarah (DBD)',a:'Dari nyamuk',k:'dbd demam berdarah dengue nyamuk',jalur:'Gigitan nyamuk Aedes; bisa menular ke bayi bila ibu sakit menjelang persalinan.',risiko:'Perdarahan ibu, prematur, dengue pada bayi baru lahir.',cegah:'3M Plus, kelambu, losion antinyamuk yang aman untuk ibu hamil.',obat:'Tidak ada obat khusus; segera ke fasilitas kesehatan bila demam, untuk pemantauan cairan dan trombosit. Hindari ibuprofen/aspirin untuk demam.',s:['S15']},
+ {n:'Zika',a:'Dari nyamuk',k:'zika nyamuk kepala kecil mikrosefali',jalur:'Gigitan nyamuk Aedes dan hubungan seksual.',risiko:'Kepala kecil (mikrosefali) dan kelainan otak berat.',cegah:'Hindari bepergian ke daerah wabah; cegah gigitan nyamuk; pakai kondom bila pasangan pernah ke daerah wabah.',obat:'Tidak ada obat; pemantauan USG.',s:['S15']},
+ {n:'Influenza dan COVID-19',a:'Cegah dengan vaksin',k:'flu influenza covid batuk pilek demam',jalur:'Percikan napas.',risiko:'Ibu hamil lebih mudah sakit berat; demam tinggi di awal kehamilan berisiko cacat tabung saraf; prematur.',cegah:'Vaksin influenza dan COVID-19 aman saat hamil; masker dan cuci tangan.',obat:'Turunkan demam dengan parasetamol; periksa bila sesak atau demam tinggi.',s:['S15','S6']}
+];
+
+/* ---------- DATA KELUHAN ---------- */
+const DANGER = ['Perdarahan dari jalan lahir, sedikit atau banyak','Sakit kepala hebat, pandangan kabur, nyeri ulu hati, atau kejang','Bengkak mendadak di wajah, tangan, dan kaki','Demam tinggi 38°C atau lebih','Muntah terus-menerus sampai tidak bisa makan dan minum','Gerakan janin berkurang atau tidak terasa (setelah 28 minggu: kurang dari 10 gerakan dalam 12 jam)','Keluar air ketuban sebelum waktunya','Nyeri perut hebat, atau kontraksi teratur sebelum 37 minggu','Sesak napas berat, jantung berdebar kencang, nyeri dada','Rasa sedih berlarut atau pikiran menyakiti diri atau bayi'];
+const KEL = [
+ {n:'Mual dan muntah',k:'mual muntah enek eneg morning sickness',a:'Normal di trimester I dan biasanya membaik setelah 12–16 minggu. Makan porsi kecil tapi sering (tiap 2–3 jam), makan biskuit kering sebelum bangun, minum sedikit-sedikit di antara waktu makan, coba jahe hangat, hindari bau menyengat. Bila TTD membuat mual, minum malam sebelum tidur.',b:'Muntah terus, tidak bisa minum, berat turun, lemas, kencing sedikit dan pekat: bisa hiperemesis gravidarum, perlu infus.',s:['S3','S6']},
+ {n:'Pusing dan lemas',k:'pusing lemas lelah capek pucat berkunang',a:'Bisa karena anemia, gula darah rendah, atau tekanan darah rendah. Makan teratur, cukup minum, bangun dari duduk perlahan. Periksa Hb bila pucat dan mudah lelah.',b:'Pusing hebat disertai pandangan kabur atau tekanan darah tinggi: tanda preeklampsia.',s:['S7','S14']},
+ {n:'Nyeri ulu hati (maag, heartburn)',k:'ulu hati maag perih asam lambung heartburn',a:'Makan sedikit-sedikit, jangan langsung berbaring setelah makan (tunggu 2 jam), tinggikan kepala saat tidur, kurangi makanan pedas, asam, berlemak, dan kopi. Antasida boleh sesuai anjuran bidan/dokter, berjarak 2 jam dari TTD.',b:'Nyeri ulu hati hebat di trimester III, apalagi dengan sakit kepala atau tekanan darah tinggi: segera periksa (bisa preeklampsia/HELLP).',s:['S6','S14']},
+ {n:'Sembelit (susah BAB)',k:'sembelit susah bab sembelit konstipasi',a:'Minum air 8–10 gelas, perbanyak sayur, buah (pepaya, pisang), dan kacang; jalan kaki 30 menit. TTD bisa memperberat sembelit; jangan berhenti, tetapi tambah serat dan air.',b:'BAB berdarah banyak atau nyeri perut hebat.',s:['S6']},
+ {n:'Kram kaki',k:'kram kaki betis kesemutan',a:'Regangkan betis (tarik ujung jari kaki ke arah tubuh), pijat ringan, cukup minum, cukupi kalsium dari susu, ikan teri, tahu.',b:'Satu betis bengkak, merah, nyeri, dan hangat: curiga bekuan darah, segera periksa.',s:['S6']},
+ {n:'Kaki bengkak',k:'bengkak kaki tungkai sembab',a:'Bengkak ringan di kaki pada sore hari sering normal di trimester III. Angkat kaki saat duduk, hindari berdiri lama, tidur miring kiri.',b:'Bengkak mendadak di wajah dan tangan, atau disertai sakit kepala dan pandangan kabur: segera ukur tekanan darah.',s:['S3','S14']},
+ {n:'Nyeri punggung dan panggul',k:'punggung pinggang panggul pegal',a:'Postur tegak, sepatu hak rendah, angkat barang dengan menekuk lutut, senam hamil, kompres hangat, bantal di antara lutut saat tidur.',b:'Nyeri punggung bawah yang datang-pergi teratur sebelum 37 minggu bisa kontraksi prematur.',s:['S9']},
+ {n:'Keputihan',k:'keputihan gatal berbau vagina',a:'Keputihan bening/putih susu tanpa bau dan tanpa gatal itu normal. Pakai celana dalam katun, ganti bila lembap, cebok dari depan ke belakang, jangan memakai sabun pembersih kewanitaan atau douche.',b:'Keputihan berbau, gatal, berwarna kuning-hijau, atau cairan bening mengalir (bisa air ketuban).',s:['S3','S15']},
+ {n:'Sering kencing',k:'kencing sering buang air kecil',a:'Normal karena rahim menekan kandung kemih. Tetap minum cukup, kurangi minum 2 jam sebelum tidur, jangan menahan kencing.',b:'Kencing perih, panas, berdarah, atau disertai demam: infeksi saluran kemih.',s:['S6']},
+ {n:'Sulit tidur',k:'susah tidur insomnia sulit tidur',a:'Tidur miring kiri dengan bantal di antara lutut dan di bawah perut, batasi layar HP 1 jam sebelum tidur, hindari kopi sore hari, tidur siang singkat.',b:'Sulit tidur disertai sedih atau cemas terus-menerus lebih dari 2 minggu: bicarakan dengan bidan/dokter.',s:['S9']},
+ {n:'Gusi berdarah',k:'gusi berdarah gigi',a:'Gusi lebih mudah berdarah saat hamil. Sikat gigi lembut 2 kali sehari, periksa gigi minimal sekali selama hamil; perawatan gigi aman, paling nyaman di trimester II.',b:'Gusi bengkak bernanah atau sakit gigi hebat.',s:['S6']},
+ {n:'Sedih dan cemas',k:'sedih cemas stres depresi takut menangis',a:'Perubahan hormon dan rasa takut menghadapi persalinan wajar. Ceritakan kepada suami atau keluarga, istirahat cukup, ikut kelas ibu hamil di Puskesmas.',b:'Sedih atau cemas terus-menerus lebih dari 2 minggu, kehilangan minat, atau ada pikiran menyakiti diri: segera bicarakan dengan bidan, dokter, atau psikolog Puskesmas. Ini bisa diobati.',s:['S3','S6']}
+];
+
+/* ---------- PROFIL ---------- */
+const KEY='sahabat-bumil-v1';
+const F=['hpht','hpl','usia','tb','bb0','bb','lila','hb','sis','dia','gdp','rh'];
+const pad=n=>String(n).padStart(2,'0');
+const iso=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const add=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x};
+const today=()=>{const t=new Date();return new Date(t.getFullYear(),t.getMonth(),t.getDate())};
+const fmt=d=>d.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'});
+const fmtS=d=>d.toLocaleDateString('id-ID',{day:'numeric',month:'short'});
+const num=v=>{const n=parseFloat(String(v??'').replace(',','.'));return isFinite(n)?n:null};
+const n1=v=>v.toLocaleString('id-ID',{maximumFractionDigits:1});
+const SAMPLE={hpht:iso(add(today(),-150)),hpl:'',usia:'27',tb:'152',bb0:'45',bb:'48.5',lila:'22.8',hb:'10.2',sis:'110',dia:'70',gdp:'',rh:''};
+let P, isSample=false;
+try{P=JSON.parse(localStorage.getItem(KEY)||'null')}catch(e){P=null}
+if(!P){P={...SAMPLE};isSample=true}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(P))}catch(e){}};
+
+/* ---------- PENILAIAN ---------- */
+function ev(p){
+ const r={};
+ let hpht=p.hpl?add(parse(p.hpl),-280):(p.hpht?parse(p.hpht):null);
+ if(hpht){const days=Math.round((today()-hpht)/864e5);r.hpht=hpht;r.days=days;r.w=Math.floor(days/7);r.d=days%7;r.hpl=add(hpht,280);r.tri=r.w<14?1:r.w<28?2:3;r.valid=days>=0&&days<=44*7}
+ const tb=num(p.tb),bb0=num(p.bb0),bb=num(p.bb),lila=num(p.lila),hb=num(p.hb),sis=num(p.sis),dia=num(p.dia),gdp=num(p.gdp),usia=num(p.usia);
+ Object.assign(r,{tb,bb0,bb,lila,hb,sis,dia,gdp,usia,rh:p.rh});
+ if(tb&&bb0){r.imt=bb0/((tb/100)**2);r.imtCat=r.imt<18.5?'kurus':r.imt<25?'normal':r.imt<30?'lebih':'obesitas'}
+ if(r.imtCat&&bb&&r.valid){const R={kurus:[12.5,18,.44,.58],normal:[11.5,16,.35,.5],lebih:[7,11.5,.23,.33],obesitas:[5,9,.17,.27]}[r.imtCat];const ex=Math.max(0,r.w-13);r.gain=bb-bb0;r.gLo=r.w<13?0:.5+ex*R[2];r.gHi=r.w<13?2:2+ex*R[3];r.gTot=R;r.gainSt=r.gain<r.gLo-.5?'kurang':r.gain>r.gHi+.5?'lebih':'sesuai'}
+ if(lila)r.kek=lila<23.5;
+ if(hb)r.anemia=hb>=11?'':hb>=10?'ringan':hb>=7?'sedang':'berat';
+ if(sis||dia)r.ht=((sis||0)>=160||(dia||0)>=110)?'berat':((sis||0)>=140||(dia||0)>=90)?'ht':'';
+ if(gdp)r.gdm=gdp>=126?'diabetes':gdp>=92?'curiga':'';
+ if(usia)r.usiaRisk=usia<20||usia>35;
+ if(tb)r.tbRisk=tb<145;
+ return r;
+}
+
+/* ---------- BERANDA ---------- */
+function ring(r){
+ const el=document.getElementById('ring');const C=2*Math.PI*114;const w=r.valid?Math.min(40,r.w+r.d/7):0;
+ const arc=(a,b)=>`<circle cx="130" cy="130" r="114" fill="none" stroke="var(--rose2)" stroke-width="14" stroke-dasharray="${C*(b-a)/40-4} ${C}" stroke-dashoffset="${-C*a/40}" transform="rotate(-90 130 130)"/>`;
+ el.innerHTML=`<defs><clipPath id="rc"><circle cx="130" cy="130" r="100"/></clipPath></defs>${arc(0,13.9)}${arc(14,27.9)}${arc(28,40)}
+ <circle class="prog" cx="130" cy="130" r="114" fill="none" stroke="var(--rose)" stroke-width="14" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${C*(1-w/40)}" transform="rotate(-90 130 130)"/>
+ <circle cx="130" cy="130" r="100" fill="var(--wallin)"/>
+ <g clip-path="url(#rc)" opacity="${r.valid?1:.45}"><svg x="20" y="20" width="220" height="220" viewBox="15 15 270 270">${scene(r.valid?Math.max(4,r.w):12)}</svg></g>`;
+}
+function beranda(r){
+ ring(r);
+ const kv=document.getElementById('kv');
+ if(r.valid){
+  const sisa=Math.round((r.hpl-today())/864e5);
+  document.getElementById('h-title').textContent=`Trimester ${['I','II','III'][r.tri-1]}, ${r.w} minggu ${r.d} hari`;
+  kv.innerHTML=`<div><span>Perkiraan lahir (HPL)</span><b>${fmt(r.hpl)}</b></div><div><span>${sisa>=0?'Sisa waktu':'Lewat HPL'}</span><b>${Math.abs(sisa)} hari</b></div><div><span>HPHT</span><b>${fmtS(r.hpht)}</b></div><div><span>Rentang cukup bulan</span><b>${fmtS(add(r.hpht,259))} – ${fmtS(add(r.hpht,293))}</b></div>`;
+  const s=wkRow(Math.min(40,Math.max(4,r.w)));
+  document.getElementById('size').innerHTML=`<span>Janin minggu ini sekitar <b>${s.len}</b>, <b>${s.wt}</b>, ${s.fruit} ${c('S16','S17')}. <a href="#janin">Lihat perkembangannya</a>. HPL = HPHT + 280 hari (bisa berbeda 1–3 hari dari rumus Naegele) ${c('S3')}</span>`;
+ }else{
+  document.getElementById('h-title').textContent='Isi HPHT untuk menghitung usia kehamilan dan HPL';
+  kv.innerHTML='';document.getElementById('size').innerHTML='';
+ }
+ // status cards
+ const cards=[];
+ const card=(lab,val,cls,tag,txt,s)=>cards.push(`<div class="st ${cls}"><div class="lab">${lab}</div><div class="val">${val}</div><span class="tag">${tag}</span><p>${txt} ${c(...s)}</p></div>`);
+ if(r.hb!=null){const m={'':['ok','Normal','Hb ≥ 11 g/dL. Lanjutkan 1 TTD setiap hari.'],ringan:['warn','Anemia ringan','Hb 10–10,9 g/dL.'+(r.tri===2&&r.hb>=10.5?' Di trimester II, sebagian pedoman memakai batas 10,5, tetapi tetap perbaiki asupan besi.':' Perbanyak makanan sumber besi dan minum TTD rutin.')],sedang:['bad','Anemia sedang','Hb 7–9,9 g/dL. Perlu pengobatan dari bidan/dokter dan cek ulang 2–4 minggu.'],berat:['bad','Anemia berat','Hb < 7 g/dL. Segera ke rumah sakit.']}[r.anemia];card('Hemoglobin (Hb)',`${n1(r.hb)} g/dL`,m[0],m[1],m[2],['S7','S3'])}else card('Hemoglobin (Hb)','–','na','Belum diisi','Normal ibu hamil ≥ 11 g/dL. Diperiksa di trimester I dan III.',['S7']);
+ if(r.lila!=null)card('Lingkar lengan atas',`${n1(r.lila)} cm`,r.kek?'bad':'ok',r.kek?'KEK (Kurang Energi Kronis)':'Normal',r.kek?'LiLA < 23,5 cm. Risiko bayi berat lahir rendah. Minta Pemberian Makanan Tambahan (PMT) di Puskesmas.':'LiLA ≥ 23,5 cm, cadangan gizi cukup.',['S3']);else card('Lingkar lengan atas','–','na','Belum diisi','Normal ≥ 23,5 cm.',['S3']);
+ if(r.imt){const lab={kurus:['warn','Kurus'],normal:['ok','Normal'],lebih:['warn','Berat badan lebih'],obesitas:['bad','Obesitas']}[r.imtCat];card('IMT sebelum hamil',n1(r.imt),lab[0],lab[1],`Target kenaikan selama hamil ${n1(r.gTot?r.gTot[0]:{kurus:12.5,normal:11.5,lebih:7,obesitas:5}[r.imtCat])}–${n1(r.gTot?r.gTot[1]:{kurus:18,normal:16,lebih:11.5,obesitas:9}[r.imtCat])} kg.`,['S8'])}else card('IMT sebelum hamil','–','na','Belum diisi','Isi tinggi dan berat sebelum hamil.',['S8']);
+ if(r.gainSt){const m={kurang:['warn','Kenaikan kurang'],sesuai:['ok','Sesuai target'],lebih:['warn','Kenaikan berlebih']}[r.gainSt];card('Kenaikan berat badan',`${r.gain>=0?'+':''}${n1(r.gain)} kg`,m[0],m[1],`Target di minggu ke-${r.w}: sekitar ${n1(r.gLo)}–${n1(r.gHi)} kg.`,['S8'])}
+ if(r.ht!=null){const m={'':['ok','Normal','Di bawah 140/90 mmHg.'],ht:['bad','Tekanan darah tinggi','≥ 140/90 mmHg. Periksa ke dokter hari ini untuk menyingkirkan preeklampsia.'],berat:['bad','Sangat tinggi','≥ 160/110 mmHg. Darurat, segera ke rumah sakit.']}[r.ht];card('Tekanan darah',`${r.sis??'–'}/${r.dia??'–'}`,m[0],m[1],m[2],['S14'])}else card('Tekanan darah','–','na','Belum diisi','Normal di bawah 140/90 mmHg.',['S14']);
+ if(r.gdm!=null){const m={'':['ok','Normal','Gula puasa < 92 mg/dL.'],curiga:['warn','Perlu tes lanjutan','Gula puasa ≥ 92 mg/dL. Minta tes TTGO 75 g untuk memastikan diabetes gestasional.'],diabetes:['bad','Tinggi','≥ 126 mg/dL, mengarah diabetes. Segera kontrol ke dokter.']}[r.gdm];card('Gula darah puasa',`${r.gdp} mg/dL`,m[0],m[1],m[2],['S13'])}
+ if(r.usia!=null)card('Usia ibu',`${r.usia} tahun`,r.usiaRisk?'warn':'ok',r.usiaRisk?'Faktor risiko':'Usia aman',r.usiaRisk?'Usia di bawah 20 atau di atas 35 tahun: periksa lebih teratur, bersalin di fasilitas dengan dokter.':'Usia 20–35 tahun.',['S3']);
+ if(r.tb!=null&&r.tbRisk)card('Tinggi badan',`${r.tb} cm`,'warn','Faktor risiko','Di bawah 145 cm berisiko panggul sempit; rencanakan bersalin di rumah sakit.',['S3']);
+ if(r.rh==='-')card('Rhesus','Negatif','warn','Perlu anti-D','Suntikan anti-D di 28 minggu dan setelah persalinan bila bayi Rh positif.',['S9']);
+ document.getElementById('status').innerHTML=cards.join('');
+ // danger
+ const dz=[];if(r.anemia==='berat')dz.push('Hb di bawah 7 g/dL (anemia berat)');if(r.ht==='berat')dz.push('tekanan darah ≥ 160/110 mmHg');if(r.ht==='ht')dz.push('tekanan darah ≥ 140/90 mmHg');if(r.gdm==='diabetes')dz.push('gula darah puasa ≥ 126 mg/dL');if(r.valid&&r.w>=42)dz.push('kehamilan sudah 42 minggu');
+ document.getElementById('danger').innerHTML=dz.length?`<div class="alert"><b>Perlu diperiksa segera:</b> ${dz.join('; ')}. Datangi Puskesmas atau rumah sakit hari ini dan bawa Buku KIA. ${c('S3','S14')}</div>`:'';
+ calendar(r);
+}
+function calendar(r){
+ const el=document.getElementById('cal');
+ if(!r.valid){el.innerHTML='<li><span></span><span>Isi HPHT terlebih dahulu.</span></li>';return}
+ const ev=[[0,12,'K1 · Dokter + USG','Pastikan hamil di dalam rahim, HPL, cek Hb, golongan darah, HIV, sifilis, hepatitis B, gula darah, protein urin.','S2'],[11,13.9,'USG skrining 11–13 minggu','Tebal tengkuk janin dan skrining preeklampsia (bila tersedia, di Sp.OG).','S9'],[14,20,'K2 · Bidan/dokter','Tekanan darah, berat, tinggi rahim, detak jantung janin; mulai kalsium bila dianjurkan.','S2'],[18,22,'USG anatomi janin','Melihat kelainan bentuk organ janin (di Sp.OG).','S9'],[20,24,'K3 · Bidan/dokter','Pemeriksaan rutin dan imunisasi Td sesuai status.','S2'],[24,28,'Tes gula TTGO 75 g','Skrining diabetes gestasional.','S13'],[27,36,'Vaksin Tdap (opsional)','Melindungi bayi dari batuk rejan; tersedia di layanan swasta.','S15'],[28,30,'K4 · Bidan/dokter + Hb ulang','Cek ulang Hb; anti-D bila Rhesus negatif; mulai hitung gerakan janin.','S2'],[30,34,'K5 · Dokter + USG','Pertumbuhan dan letak janin, plasenta, ketuban; rencana tempat dan cara bersalin.','S2'],[35,37,'K6 · Bidan/dokter','Persiapan persalinan (P4K), tas persalinan, rencana KB.','S2'],[36,37.9,'Tes GBS (bila tersedia)','Usap vagina-rektum.','S9'],[37,41,'Kontrol tiap minggu','Cukup bulan. Kenali tanda persalinan.','S3'],[40,40,'HPL','Hari perkiraan lahir. Bila belum bersalin di 41 minggu, dokter biasanya membahas induksi.','S10']];
+ el.innerHTML=ev.map(e=>{const a=add(r.hpht,Math.round(e[0]*7)),b=add(r.hpht,Math.round(e[1]*7)+6);const now=today();const cls=b<now?'past':(a<=now&&now<=b?'now':'');return `<li class="${cls}"><span><span class="d">${e[0]===e[1]?fmtS(a):fmtS(a)+' – '+fmtS(b)}</span><br><span class="w">${e[0]===e[1]?e[0]:e[0]+'–'+Math.floor(e[1])} minggu</span></span><span><b>${e[2]}</b> ${c(e[4])}<br><span class="note">${e[3]}</span></span></li>`}).join('');
+}
+
+/* ---------- RENCANA ---------- */
+function plan(r){
+ const G=[];
+ G.push({h:'Untuk semua ibu hamil',why:'Dasar gizi kehamilan menurut AKG 2019 dan Buku KIA.',eat:[
+  ['Isi Piringku setiap makan','Separuh piring sayur dan buah, separuh lagi nasi/umbi dan lauk; lauk lebih banyak dari nasi. Makan 3 kali + 2 selingan.',['S3','S4']],
+  ['Lauk hewani setiap hari','Telur, ikan, ayam, atau daging. Protein naik menjadi 70–90 g/hari di trimester II–III.',['S4']],
+  ['Tablet Tambah Darah (TTD) 1 tablet setiap hari','Berisi 60 mg besi + 400 mcg asam folat, minimal 90 tablet selama hamil. Minum dengan air putih atau air jeruk.',['S3','S6']],
+  ['Ikan rendah merkuri 2–3 kali seminggu','Kembung, sarden, salmon, lele, nila, teri: sumber DHA untuk otak janin.',['S12']],
+  ['Susu, tahu, ikan teri, sayur hijau','Kebutuhan kalsium 1.200 mg/hari untuk tulang janin dan mencegah preeklampsia.',['S4','S11']],
+  ['Air putih 8–10 gelas','Kebutuhan air sekitar 2,6 liter/hari.',['S4']],
+  ['Garam beriodium','Iodium 220 mcg/hari untuk perkembangan otak janin.',['S4']]],
+ avoid:[
+  ['Alkohol, rokok, asap rokok, narkoba','Tidak ada batas aman; menyebabkan cacat, bayi kecil, keguguran.',['S6']],
+  ['Daging, telur, seafood mentah atau setengah matang','Risiko toksoplasma, Salmonella, Listeria.',['S12','S15']],
+  ['Susu tidak dipasteurisasi dan keju lunak','Risiko Listeria (keguguran, lahir mati).',['S12']],
+  ['Ikan tinggi merkuri','Hiu, todak, king mackerel, tilefish, marlin, tuna bigeye.',['S12']],
+  ['Kafein lebih dari 200 mg/hari','Batas sekitar 1–2 cangkir kopi atau 3–4 cangkir teh sehari.',['S6']],
+  ['Jamu, obat, dan suplemen tanpa resep','Sebagian memicu kontraksi atau merusak janin; ibuprofen dihindari terutama setelah 20 minggu.',['S9']],
+  ['Teh, kopi, atau susu bersamaan dengan TTD','Menghambat penyerapan besi; beri jarak minimal 2 jam.',['S6']]],
+ todo:[]});
+ if(r.valid&&r.tri===1)G.push({h:'Karena Anda di trimester I',why:'Organ janin sedang terbentuk.',eat:[['Asam folat cukup','600 mcg/hari dari TTD/suplemen dan sayur hijau, kacang; mencegah cacat tabung saraf.',['S4','S6']],['Makanan kering porsi kecil bila mual','Biskuit, roti, nasi tim; makan tiap 2–3 jam.',['S3']]],avoid:[['Obat apa pun tanpa resep','Trimester I paling rawan terhadap obat dan zat kimia.',['S9']]],todo:[['Periksa ke dokter dengan USG (K1)','Memastikan kehamilan normal dan menentukan HPL.',['S1','S2']]]});
+ if(r.anemia){const berat=r.anemia!=='ringan';G.push({h:`Karena Hb Anda ${n1(r.hb)} g/dL (anemia ${r.anemia})`,why:'Batas normal ibu hamil 11 g/dL. Anemia meningkatkan risiko perdarahan saat persalinan, bayi lahir kecil dan prematur.',tone:berat?'bad':'warn',eat:[
+  ['Sumber besi heme setiap hari','Daging sapi, hati ayam/sapi (porsi kecil, 1–2 kali seminggu), ikan, ayam, kerang. Diserap 15–35%.',['S7','S6']],
+  ['Sayur hijau dan kacang bersama lauk hewani','Bayam, daun kelor, kangkung, tempe, tahu, kacang merah.',['S6']],
+  ['Buah vitamin C saat makan dan saat minum TTD','Jeruk, jambu biji, tomat, pepaya; meningkatkan penyerapan besi.',['S6','S9']],
+  [berat?'TTD dosis pengobatan sesuai resep':'TTD 1 tablet setiap hari tanpa terlewat',berat?'Umumnya 2 tablet/hari atau 120–200 mg besi/hari; dokter dapat memberi besi lewat infus bila tidak membaik.':'Minum malam sebelum tidur bila mual.',['S9','S3']]],
+  avoid:[['Teh, kopi, cokelat, susu bersamaan dengan makan utama dan TTD','Tanin dan kalsium menghambat penyerapan besi; minum 2 jam setelahnya.',['S6']],['Antasida/obat maag berdekatan dengan TTD','Beri jarak 2 jam.',['S9']]],
+  todo:[['Cek Hb ulang 2–4 minggu lagi','Hb seharusnya naik sekitar 1 g/dL dalam 2–4 minggu.',['S9']],['Bila tidak membaik','Minta periksa feritin, thalassemia, dan cacingan/malaria.',['S9','S7']],...(r.anemia==='berat'?[['Segera ke rumah sakit','Hb < 7 g/dL dapat memerlukan transfusi.',['S7']]]:[])]})}
+ const kurang=r.kek||r.imtCat==='kurus'||r.gainSt==='kurang';
+ if(kurang){const why=[r.kek&&`LiLA ${n1(r.lila)} cm (< 23,5 cm = KEK)`,r.imtCat==='kurus'&&`IMT sebelum hamil ${n1(r.imt)} (kurus)`,r.gainSt==='kurang'&&`kenaikan berat ${n1(r.gain)} kg, di bawah target`].filter(Boolean).join(', ');
+  G.push({h:'Karena status gizi Anda kurang',why:`${why}. Risiko bayi berat lahir rendah dan stunting.`,tone:'warn',eat:[
+  ['Tambah 1 porsi makan dan 2–3 selingan padat gizi','Misalnya roti + telur, bubur kacang hijau, pisang + susu, nasi tim ikan.',['S4','S3']],
+  ['Telur 1–2 butir per hari dan lauk hewani setiap makan','Protein hewani paling efektif menambah berat janin.',['S4']],
+  ['Susu 2 gelas per hari','Menambah energi, protein, dan kalsium.',['S4']],
+  ['Makanan Tambahan (PMT) dari Puskesmas','Ibu hamil KEK berhak mendapat PMT berbahan pangan lokal.',['S3']]],
+  avoid:[['Melewatkan sarapan','Jarak makan terlalu lama mengurangi asupan total.',['S3']],['Minuman manis dan jajanan kosong gizi sebagai pengganti makan','Kenyang tetapi rendah protein.',['S4']]],
+  todo:[['Ukur LiLA dan berat badan setiap bulan','Pantau di Posyandu/Puskesmas.',['S3']]]})}
+ if(r.gainSt==='lebih'||r.imtCat==='obesitas'||r.imtCat==='lebih')G.push({h:'Karena berat badan Anda di atas target',why:'Kenaikan berlebih atau obesitas meningkatkan risiko diabetes gestasional, preeklampsia, bayi besar, dan operasi caesar.',tone:'warn',eat:[['Nasi merah, ubi, jagung, gandum','Karbohidrat kompleks lebih mengenyangkan.',['S4']],['Sayur lebih banyak di piring','Serat menahan lapar.',['S3']],['Lauk direbus, dikukus, dipanggang','Mengurangi lemak.',['S4']]],avoid:[['Minuman manis, gorengan, kue manis','Sumber kalori berlebih.',['S9']],['Diet ketat atau puasa untuk menurunkan berat','Tidak dianjurkan saat hamil; cukup memperlambat kenaikan.',['S8']]],todo:[['Jalan kaki atau senam hamil 30 menit, 5 hari/minggu','Total 150 menit per minggu bila tidak ada larangan dokter.',['S9']],['Tes gula darah TTGO 24–28 minggu','Skrining diabetes gestasional.',['S13']]]});
+ if(r.ht)G.push({h:`Karena tekanan darah Anda ${r.sis}/${r.dia} mmHg`,why:'Tekanan ≥ 140/90 mmHg setelah 20 minggu bisa menjadi preeklampsia, penyebab utama kematian ibu.',tone:'bad',eat:[['Kalsium sesuai anjuran','Susu, ikan teri, tahu; suplemen kalsium bila diresepkan.',['S11','S14']],['Makan seimbang dengan garam secukupnya','Tidak perlu diet sangat rendah garam, tetapi hindari makanan sangat asin.',['S14']]],avoid:[['Menunda pemeriksaan','Preeklampsia bisa memburuk cepat.',['S14']],['Menghentikan obat darah tinggi sendiri','Ikuti resep dokter.',['S14']]],todo:[['Periksa ke dokter hari ini','Cek protein urin dan darah.',['S14']],['Waspadai sakit kepala, pandangan kabur, nyeri ulu hati, bengkak mendadak','Tanda preeklampsia berat: segera ke rumah sakit.',['S14','S3']]]});
+ if(r.gdm)G.push({h:`Karena gula darah puasa Anda ${r.gdp} mg/dL`,why:'Gula darah tinggi membuat bayi terlalu besar dan bisa mengalami gula rendah setelah lahir.',tone:r.gdm==='diabetes'?'bad':'warn',eat:[['Makan porsi kecil 3 kali + 2–3 selingan','Gula darah lebih stabil.',['S13','S9']],['Karbohidrat kompleks dan protein setiap makan','Nasi merah, roti gandum, sayur, lauk.',['S9']]],avoid:[['Minuman manis, nasi porsi besar, kue, buah sangat manis berlebihan','Menaikkan gula darah cepat.',['S9']]],todo:[['Tes TTGO 75 g untuk memastikan','Positif bila puasa ≥ 92, 1 jam ≥ 180, 2 jam ≥ 153 mg/dL.',['S13']],['Pantau gula darah sesuai jadwal dokter','Insulin bila target tidak tercapai.',['S9']]]});
+ if(r.valid&&r.tri===3)G.push({h:'Karena Anda di trimester III',why:'Persiapan persalinan.',eat:[['Lauk hewani dan TTD tetap rutin','Cadangan besi bayi dibentuk di trimester III.',['S6']]],avoid:[['Tidur telentang lama','Tidur miring, terutama ke kiri, setelah 28 minggu.',['S9']]],todo:[['Hitung gerakan janin setiap hari','Minimal 10 gerakan dalam 12 jam.',['S3']],['Siapkan P4K','Tempat bersalin, transportasi, dana/BPJS, calon donor darah, pendamping, rencana KB.',['S3']]]});
+ if(r.usiaRisk||r.tbRisk)G.push({h:'Karena ada faktor risiko',why:[r.usiaRisk&&`usia ${r.usia} tahun`,r.tbRisk&&`tinggi badan ${r.tb} cm`].filter(Boolean).join(' dan ')+'.',tone:'warn',eat:[],avoid:[],todo:[['Periksa kehamilan tepat jadwal dan bersalin di rumah sakit dengan dokter','Agar penyulit cepat ditangani.',['S3','S2']]]});
+ const L=(a,cls)=>a.length?`<ul class="items ${cls}">${a.map(x=>`<li><b>${x[0]}</b><span>${x[1]} ${c(...x[2])}</span></li>`).join('')}</ul>`:'';
+ document.getElementById("rencana-list").innerHTML=G.map(g=>`<div class="card group" ${g.tone?`style="border-color:var(--${g.tone==='bad'?'red':'amber'})"`:''}><h3>${esc(g.h)}</h3><p class="why">${esc(g.why)}</p>
+  <div class="cols">${g.eat.length?`<div><h3 style="color:var(--teal)">Dianjurkan</h3>${L(g.eat,'')}</div>`:''}${g.avoid.length?`<div><h3 style="color:var(--red)">Hindari</h3>${L(g.avoid,'no')}</div>`:''}</div>
+  ${g.todo.length?`<h3 style="color:var(--amber);margin-top:10px">Yang perlu dilakukan</h3>${L(g.todo,'do')}`:''}</div>`).join('');
+ return G;
+}
+
+/* ---------- JADWAL ---------- */
+let lastDoses=[];
+function sched(r){
+ const j=J(),S=[],a=(t,title,body,k,s,x={})=>S.push({t,title,body,k,s,...x});
+ const kur=r.kek||r.imtCat==='kurus'||r.gainSt==='kurang',t1=r.valid&&r.tri===1,t3=r.valid&&r.tri===3;
+ const fb=foodsBySlot(r),fd=sl=>fb[sl]?` <b>Menu pilihan Anda:</b> ${fb[sl].map(x=>esc(x.name)).join(', ')}.`:'';
+ a(j.bangun,'Bangun dan minum 2 gelas air',t1?'Bila mual, makan 2–3 biskuit kering sebelum turun dari tempat tidur.':'Membantu mencegah sembelit.','makan',['S4']);
+ a(j.sarapan,'Sarapan Isi Piringku','Nasi 1 centong, telur, tumis sayur hijau, tempe/tahu, buah.'+(kur?' Tambah 1 butir telur.':'')+(r.gdm?' Nasi secukupnya, pilih nasi merah/roti gandum.':'')+fd('sarapan'),'makan',['S3','S4'],{mine:!!fb.sarapan});
+ if(r.gdm)a(j.sarapan+60,'Cek gula darah 1 jam setelah makan','Sesuai jadwal dokter; catat hasilnya.','cek',['S13']);
+ a(j.sarapan+150,'Selingan pagi',(kur?'Roti + telur atau bubur kacang hijau.':(r.gainSt==='lebih'?'Buah potong atau yogurt tanpa gula.':'Buah atau kacang rebus.'))+fd('selpagi'),'makan',['S4'],{mine:!!fb.selpagi});
+ a(j.siang,'Makan siang','Nasi, ikan atau daging, sayur, buah.'+(r.anemia?' Utamakan daging merah/hati/ikan + jeruk atau jambu.':'')+fd('siang'),'makan',['S4'],{mine:!!fb.siang});
+ a(j.siang+60,'Istirahat siang 1 jam',t3?'Tidur miring kiri.':'Berbaring atau tidur siang.','aktivitas',['S9']);
+ a(j.siang+180,'Selingan sore',(kur?'Pisang, atau kue kacang hijau.':'Kacang rebus, buah, atau yogurt.')+fd('selsore'),'makan',['S4'],{mine:!!fb.selsore});
+ if(r.ht!=='berat')a(j.siang+240,'Jalan kaki atau senam hamil 30 menit','Intensitas ringan-sedang: masih bisa bicara. Hentikan bila pusing, nyeri, atau keluar cairan/darah.','aktivitas',['S9']);
+ a(j.malam,'Makan malam','Nasi, lauk hewani, sup sayur, buah.'+fd('malam'),'makan',['S4'],{mine:!!fb.malam});
+ if(t3)a(j.malam+90,'Hitung gerakan janin','Hitung sampai 10 gerakan. Kurang dari 10 dalam 12 jam: segera periksa.','cek',['S3']);
+ if(kur||fb.selmalam)a(j.malam+120,'Selingan malam',(kur?'Roti isi atau buah.':'')+fd('selmalam'),'makan',['S4'],{mine:!!fb.selmalam});
+ a(j.tidur,'Tidur 7–9 jam',t3?'Tidur miring kiri dengan bantal di antara lutut.':'Kurangi layar HP 1 jam sebelumnya.','aktivitas',['S9']);
+ const doses=placeDoses(r,j);lastDoses=doses;
+ doses.forEach(d=>a(d.t,d.title,d.body,d.k,d.s,{mine:d.user,iid:d.id}));
+ S.sort((x,y)=>x.t-y.t);lastRows=S;
+ const dk='sb-done-'+iso(today());let done={};try{done=JSON.parse(localStorage.getItem(dk)||'{}')}catch(e){}
+ const why=[r.anemia&&`anemia ${r.anemia}`,kur&&'gizi kurang',r.ht&&'tekanan darah tinggi',r.gdm&&'gula darah tinggi',r.valid&&`trimester ${['I','II','III'][r.tri-1]}`].filter(Boolean);
+ const nItems=ITEMS.filter(active).length;
+ document.getElementById('j-lead').textContent=(why.length?`Disusun untuk kondisi Anda: ${why.join(', ')}.`:'Jadwal standar untuk ibu hamil sehat.')+(nItems?` Termasuk ${nItems} catatan konsumsi Anda.`:'')+' Jarak minum diatur otomatis, misalnya zat besi 2 jam dari susu dan kalsium.';
+ const prn=ITEMS.filter(x=>active(x)&&x.freq==='prn').map(x=>esc(x.name));
+ document.getElementById('j-prn').innerHTML=prn.length?`<b>Bila perlu (tidak dijadwalkan):</b> ${prn.join(', ')}.`:'';
+ document.getElementById('sched').innerHTML=S.map(x=>{const id=m2t(x.t)+x.title;return `<li class="${x.mine?'mine':''}"><span class="t">${m2t(x.t)}</span><div><b>${esc(x.title)}</b><span class="k ${x.k}">${x.k}</span>${x.mine?'<span class="mine-tag">dari catatan Anda</span>':''}<p>${x.body} ${c(...x.s)}</p><label class="chk"><input type="checkbox" data-id="${esc(id)}" ${done[id]?'checked':''}> Sudah</label></div></li>`}).join('');
+ document.getElementById('sched').onchange=e=>{const t=e.target;if(!t.dataset.id)return;done[t.dataset.id]=t.checked;try{localStorage.setItem(dk,JSON.stringify(done))}catch(_){}};
+ return S;
+}
+
+/* ---------- PENYAKIT & KELUHAN ---------- */
+const disHTML=d=>`<details><summary><span>${d.n}<small>${d.a}</small></span></summary><dl><dt>Cara menular</dt><dd>${d.jalur}</dd><dt>Risiko bagi bayi</dt><dd>${d.risiko}</dd><dt>Pencegahan</dt><dd>${d.cegah}</dd><dt>Pengobatan</dt><dd>${d.obat} ${c(...d.s)}</dd></dl></details>`;
+const kelHTML=k=>`<details><summary><span>${k.n}</span></summary><dl><dt>Yang bisa dilakukan</dt><dd>${k.a} ${c(...k.s)}</dd><dt style="color:var(--red)">Segera periksa bila</dt><dd>${k.b}</dd></dl></details>`;
+function renderDis(q=''){q=q.toLowerCase().trim();const L=DIS.filter(d=>!q||(d.n+' '+d.k+' '+d.a).toLowerCase().includes(q));document.getElementById("penyakit-list").innerHTML=L.length?L.map(disHTML).join(''):'<p class="note">Tidak ditemukan. Coba kata lain.</p>'}
+document.getElementById('bahaya').innerHTML=DANGER.map(x=>`<li><span>${x}</span></li>`).join('')+`<li><span class="note">Sumber ${c('S3','S14')}</span></li>`;
+document.getElementById("keluhan-list").innerHTML=KEL.map(kelHTML).join('');
+document.getElementById('p-q').oninput=e=>renderDis(e.target.value);
+document.getElementById('srclist').innerHTML=Object.entries(SRC).map(([k,v])=>`<li id="src-${k}"><b>${k}</b> · ${esc(v.t)}${v.u?` <a href="${v.u}" target="_blank" rel="noopener">Buka</a>`:''}</li>`).join('');
+
+/* ---------- TANYA ---------- */
+const QS=['Hb saya rendah, apa yang harus dimakan?','LiLA saya 22 cm, berbahaya tidak?','Bolehkah makan sate setengah matang?','Apa itu TORCH dan perlu dites?','Kaki saya bengkak, normal tidak?','Kapan saya harus ke dokter?'];
+document.getElementById('qchips').innerHTML=QS.map(q=>`<button type="button">${q}</button>`).join('');
+document.getElementById('qchips').onclick=e=>{if(e.target.tagName==='BUTTON'){document.getElementById('q').value=e.target.textContent;document.getElementById('ask').requestSubmit()}};
+const words=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g,' ').split(/\s+/).filter(w=>w.length>=2);
+function localSearch(q){
+ const W=words(q);const pool=[...KEL.map(k=>({type:'Keluhan',html:kelHTML(k),txt:k.n+' '+k.k+' '+k.a})),...DIS.map(d=>({type:'Penyakit',html:disHTML(d),txt:d.n+' '+d.k+' '+d.a+' '+d.cegah}))];
+ const extra=[['hb darah anemia besi ttd pucat tambah','rencana'],['lila lengan kek kurus gizi berat','rencana'],['makan makanan konsumsi minum hindari pantang','rencana'],['jadwal minum obat kalsium','jadwal'],['hpl lahir kapan usia minggu','beranda']];
+ const sc=pool.map(p=>({p,s:W.reduce((a,w)=>a+(p.txt.toLowerCase().includes(w)?1:0),0)})).filter(x=>x.s>0).sort((a,b)=>b.s-a.s).slice(0,3);
+ const links=extra.filter(e=>W.some(w=>e[0].split(' ').some(k=>k===w||(w.length>3&&(w.includes(k)&&k.length>3||k.includes(w)))))).map(e=>e[1]);
+ const uniq=[...new Set(links)];const name={rencana:'Lihat anjuran makan sesuai data Anda',jadwal:'Lihat jadwal harian Anda',beranda:'Lihat usia kehamilan dan HPL'};
+ document.getElementById('local').innerHTML=(sc.length||uniq.length)?`<h2>Dari panduan aplikasi</h2>${uniq.map(u=>`<p><a href="#${u}">${name[u]}</a></p>`).join('')}${sc.map(x=>x.p.html).join('')}`:'';
+}
+function profileText(r){
+ const t=[];if(r.valid)t.push(`usia kehamilan ${r.w} minggu ${r.d} hari (trimester ${r.tri}), HPL ${fmt(r.hpl)}`);if(r.usia)t.push(`usia ibu ${r.usia} tahun`);if(r.hb)t.push(`Hb ${r.hb} g/dL${r.anemia?' (anemia '+r.anemia+')':''}`);if(r.lila)t.push(`LiLA ${r.lila} cm${r.kek?' (KEK)':''}`);if(r.imt)t.push(`IMT pra-hamil ${n1(r.imt)} (${r.imtCat})`);if(r.gainSt)t.push(`kenaikan berat ${n1(r.gain)} kg (${r.gainSt})`);if(r.sis)t.push(`tekanan darah ${r.sis}/${r.dia}`);if(r.gdp)t.push(`gula puasa ${r.gdp}`);if(r.rh)t.push(`rhesus ${r.rh==='-'?'negatif':'positif'}`);const its=(typeof ITEMS!=='undefined'?ITEMS:[]).filter(x=>x.type!=='makan').map(x=>`${x.name}${x.dose?' '+x.dose:''}${x.freq?' '+x.freq+'x/hari':''}`);if(its.length)t.push('mengonsumsi: '+its.join(', '));return t.join('; ')||'belum ada data';
+}
+const KB=()=>[
+ 'Batas: anemia hamil Hb<11 (ringan 10-10,9; sedang 7-9,9; berat<7) [S7]. LiLA<23,5 cm = KEK [S3]. Hipertensi >=140/90, berat >=160/110 [S14]. Gula puasa >=92 curiga DMG, TTGO 75 g puasa>=92/1j>=180/2j>=153 [S13]. Kenaikan BB menurut IMT: kurus 12,5-18; normal 11,5-16; lebih 7-11,5; obes 5-9 kg [S8].',
+ 'TTD 60 mg besi + 400 mcg folat 1x/hari, min 90 tablet; minum dengan vit C, jauhkan 2 jam dari teh/kopi/susu/kalsium [S3][S6]. Kalsium 1,5-2 g/hari dibagi 3 bagi asupan rendah [S11]. AKG: energi +180/+300/+300 kkal, protein 61/70/90 g, folat 600 mcg, besi 18/27/27 mg, kalsium 1200 mg, iodium 220 mcg [S4].',
+ 'ANC minimal 6 kali (1 TM I, 2 TM II, 3 TM III), 2 kali dokter+USG [S1][S2]. Hindari: alkohol, rokok, daging/telur mentah, susu tidak pasteurisasi, keju lunak, ikan tinggi merkuri, kafein >200 mg [S6][S12].',
+ 'Tanda bahaya: '+DANGER.join('; ')+' [S3][S14].',
+ 'Penyakit: '+DIS.map(d=>`${d.n}: ${d.risiko} Cegah: ${d.cegah} Obat: ${d.obat} [${d.s.join('][')}]`).join(' | '),
+ 'Keluhan: '+KEL.map(k=>`${k.n}: ${k.a} Bahaya: ${k.b} [${k.s.join('][')}]`).join(' | '),
+ 'Perkembangan janin per minggu: '+WEEKS.map(x=>`${x[0]} mg: ${x[1]}, ${wkRow(x[0]).wt}; janin: ${x[3]} ibu: ${x[4]}`).join(' | ')+' [S16][S17]',
+ 'Daftar sumber: '+Object.entries(SRC).map(([k,v])=>`${k}=${v.t}`).join(' || ')
+].join('\n');
+let sample=null,ctrl=null;
+const askBtn=document.getElementById('ask-btn');
+document.getElementById('ask').addEventListener('submit',async e=>{
+ e.preventDefault();const q=document.getElementById('q').value.trim();if(!q)return;
+ localSearch(q);
+ const box=document.getElementById('ai-box'),out=document.getElementById('ai');
+ if(!sample){box.hidden=true;return}
+ if(ctrl)ctrl.abort();ctrl=new AbortController();box.hidden=false;out.textContent='Sedang menyiapkan jawaban…';askBtn.disabled=true;
+ const r=ev(P);
+ const prompt=`Anda adalah asisten edukasi kesehatan ibu hamil di aplikasi "Panduan Kehamilan Istriku Tasya" untuk orang awam di Indonesia.
+Aturan:
+- Jawab dalam Bahasa Indonesia sederhana, ramah, singkat (maksimal sekitar 200 kata), gunakan poin bila membantu. Tanpa format markdown tebal/judul; gunakan tanda "-" untuk poin.
+- Gunakan HANYA fakta dari PENGETAHUAN di bawah. Setiap anjuran atau angka diberi kode sumber seperti [S7]. Jangan mengarang sumber atau angka lain. Bila pertanyaan di luar pengetahuan ini, katakan tidak tersedia di panduan dan sarankan bertanya ke bidan/dokter.
+- Sesuaikan dengan data ibu bila relevan.
+- Jangan mendiagnosis pasti dan jangan memberi dosis obat resep; katakan dosis mengikuti bidan/dokter.
+- Bila ada tanda bahaya, mulai jawaban dengan kalimat: "Segera ke Puskesmas atau rumah sakit".
+- Akhiri dengan baris "Sumber:" berisi kode yang dipakai dan nama singkatnya.
+
+DATA IBU: ${profileText(r)}
+
+PENGETAHUAN:
+${KB()}
+
+PERTANYAAN: ${q}`;
+ try{await sample(prompt,{signal:ctrl.signal,cache:false,onText:({text})=>{out.textContent=text}})}
+ catch(err){if(err&&err.name==='AbortError')return;out.textContent=err&&err.code==='not_granted'?'Asisten belum diizinkan. Jawaban dari panduan aplikasi ada di bawah.':err&&err.code==='rate_limited'?'Asisten sedang sibuk, coba lagi sebentar lagi. Jawaban dari panduan aplikasi ada di bawah.':'Asisten tidak dapat menjawab saat ini. Jawaban dari panduan aplikasi ada di bawah.'}
+ finally{askBtn.disabled=false}
+});
+(async()=>{try{const u=window.claude&&window.claude.use?await window.claude.use('sample'):null;sample=u||null}catch(e){sample=null}})();
+
+/* ---------- PERKEMBANGAN JANIN ---------- */
+const GW={10:35,11:45,12:58,13:73,14:93,15:117,16:146,17:181,18:223,19:273,20:331,21:399,22:478,23:568,24:670,25:785,26:913,27:1055,28:1210,29:1379,30:1559,31:1751,32:1953,33:2162,34:2377,35:2595,36:2813,37:3028,38:3236,39:3435,40:3619};
+const WEEKS=[
+[4,'0,1 cm','biji wijen','Blastokista baru menempel di dinding rahim dan membentuk tiga lapisan sel yang kelak menjadi semua organ. Plasenta mulai terbentuk.','Terlambat haid. Tes kehamilan urin mulai bisa positif.'],
+[5,'0,2 cm','biji jeruk','Tabung saraf, calon otak dan sumsum tulang belakang, mulai terbentuk. Jantung sederhana mulai berdenyut.','Mual, payudara nyeri, dan mudah lelah mulai terasa. Pastikan minum asam folat.'],
+[6,'0,5 cm','biji kacang hijau','Tunas lengan dan tungkai muncul, tabung saraf menutup. Detak jantung bisa terlihat lewat USG transvaginal.','Mual dan muntah meningkat. Makan porsi kecil tapi sering.'],
+[7,'1 cm','biji kacang merah','Otak tumbuh cepat. Bakal mata, telinga, dan hidung terbentuk; tangan masih berbentuk dayung.','Sering buang air kecil. Jadwalkan K1 ke dokter dengan USG.'],
+[8,'1,6 cm','buah anggur','Jari tangan mulai terpisah dan semua organ utama sudah mulai terbentuk. Janin bergerak, tetapi belum terasa.','Rahim sebesar jeruk. Pakaian mulai terasa sempit di pinggang.'],
+[9,'2,3 cm','buah kelengkeng','Ekor embrio menghilang, kelopak mata menutup, organ kelamin mulai terbentuk.','Emosi naik-turun karena hormon. Istirahat cukup.'],
+[10,'3,1 cm','buah stroberi','Akhir masa embrio; kini disebut janin. Organ vital sudah ada dan mulai bekerja, kuku mulai tumbuh.','Volume darah mulai naik; pembuluh darah di kulit lebih terlihat.'],
+[11,'4,1 cm','buah duku','Tulang mulai mengeras, tangan bisa membuka dan menutup, ginjal mulai membuat urin.','Mual biasanya mulai berkurang menjelang akhir trimester I.'],
+[12,'5,4 cm','jeruk nipis','Wajah sudah tampak seperti manusia; refleks menghisap dan menggenggam berkembang.','Puncak rahim mulai teraba di atas tulang kemaluan. Waktu USG skrining 11–13 minggu.'],
+[13,'6,7 cm','jeruk lemon','Sidik jari terbentuk; usus pindah dari tali pusat ke dalam perut. Akhir trimester I.','Energi mulai kembali; risiko keguguran sudah jauh menurun.'],
+[14,'8,7 cm','buah sawo','Janin bisa mengernyit dan menyeringai; rambut halus (lanugo) mulai tumbuh.','Trimester II, masa paling nyaman. Kunjungan K2.'],
+[15,'10 cm','buah apel','Janin mulai peka cahaya melalui kelopak yang tertutup; tulang makin kuat.','Hidung tersumbat dan gusi mudah berdarah itu wajar. Sikat gigi lembut.'],
+[16,'11,6 cm','buah alpukat','Otot leher dan punggung lebih kuat sehingga kepala lebih tegak; mata mulai bergerak perlahan.','Ibu yang pernah hamil kadang sudah merasakan gerakan halus.'],
+[17,'13 cm','buah pir','Lemak mulai tersimpan di bawah kulit; tali pusat makin tebal dan kuat.','Nafsu makan naik. Pilih makanan bergizi, bukan porsi dobel.'],
+[18,'14,2 cm','buah paprika','Telinga sudah di tempatnya dan janin mulai mendengar.','Waktu USG anatomi detail 18–22 minggu.'],
+[19,'15,3 cm','buah mangga kecil','Kulit dilapisi verniks, lapisan putih berlemak yang melindunginya dari air ketuban.','Gerakan pertama seperti kepakan kupu-kupu sering terasa 18–20 minggu.'],
+[20,'25 cm','buah pisang','Separuh jalan. Janin menelan air ketuban dan membuat mekonium (tinja pertama). Mulai minggu ini panjang diukur kepala sampai tumit.','Puncak rahim setinggi pusar. Mulai kalsium bila dianjurkan.'],
+[21,'26,7 cm','wortel besar','Gerakan makin kuat dan teratur; janin punya siklus tidur dan bangun.','Kaki kram dan punggung pegal mulai muncul.'],
+[22,'27,8 cm','pepaya kecil','Alis dan bulu mata tumbuh; indra peraba berkembang, janin sering menyentuh wajahnya.','Stretch mark dan garis gelap di perut itu wajar.'],
+[23,'28,9 cm','mangga besar','Pembuluh darah paru berkembang untuk persiapan bernapas; janin bisa mendengar suara ibu.','Kaki sedikit bengkak di sore hari. Angkat kaki saat duduk.'],
+[24,'30 cm','jagung','Paru mulai membuat surfaktan. Batas viabilitas: bila lahir, bisa bertahan dengan perawatan intensif.','Tes gula TTGO 24–28 minggu.'],
+[25,'34,6 cm','kembang kol','Tangan bisa mengepal kuat; rambut kepala mulai tumbuh.','Mulai sulit tidur. Tidur miring dengan bantal.'],
+[26,'35,6 cm','kubis kecil','Mata mulai membuka; janin bereaksi terhadap suara keras.','Kontraksi palsu (Braxton Hicks) bisa mulai terasa.'],
+[27,'36,6 cm','kembang kol besar','Otak sangat aktif; janin bisa cegukan, terasa seperti ketukan berirama.','Akhir trimester II. Vaksin Tdap bisa diberikan 27–36 minggu.'],
+[28,'37,6 cm','terong besar','Trimester III. Janin bisa berkedip. Bayi yang lahir di usia ini punya peluang hidup tinggi dengan perawatan NICU.','Mulai hitung gerakan janin, cek ulang Hb, anti-D bila Rhesus negatif.'],
+[29,'38,6 cm','labu kecil','Otot dan paru terus matang; tulang menyerap banyak kalsium.','Cukupi kalsium dan zat besi.'],
+[30,'39,9 cm','kubis besar','Lanugo mulai rontok; permukaan otak makin berlipat.','Sesak ringan karena rahim menekan diafragma.'],
+[31,'41,1 cm','kelapa muda','Kelima indra berfungsi; janin bisa menoleh.','Sering kencing lagi. Jangan kurangi minum.'],
+[32,'42,4 cm','bengkuang besar','Kuku kaki tumbuh. Sebagian besar janin mulai berposisi kepala di bawah.','Kunjungan dokter + USG (K5): posisi janin dan plasenta.'],
+[33,'43,7 cm','buah nanas','Tulang tengkorak masih lunak dan belum menyatu, memudahkan lewat jalan lahir.','Siapkan P4K dan tas persalinan.'],
+[34,'45 cm','melon kecil','Saraf pusat dan paru makin matang; lemak memenuhi tubuh.','Nyeri ulu hati sering muncul. Makan sedikit-sedikit.'],
+[35,'46,2 cm','melon','Sebagian besar perkembangan fisik selesai; kini janin terutama menambah berat.','Kontrol tiap 1–2 minggu.'],
+[36,'47,4 cm','pepaya besar','Pada kehamilan pertama kepala mulai turun ke panggul. Gerakan terasa seperti dorongan karena ruang makin sempit.','Napas lebih lega, tetapi lebih sering kencing. Tes GBS bila tersedia.'],
+[37,'48,6 cm','labu kuning','Cukup bulan awal: organ siap bekerja di luar rahim.','Kenali tanda persalinan: kontraksi teratur, lendir darah, air ketuban.'],
+[38,'49,8 cm','semangka kecil','Lanugo hampir hilang; janin bertambah berat sekitar 30 g per hari.','Kontrol setiap minggu.'],
+[39,'50,7 cm','semangka kecil','Paru menghasilkan lebih banyak surfaktan; otak masih tumbuh pesat.','Istirahat dan tetap pantau gerakan janin.'],
+[40,'51,2 cm','semangka','Hari perkiraan lahir. Hanya sekitar 5% bayi lahir tepat di HPL.','Bila belum bersalin di 41 minggu, dokter akan membahas induksi.']];
+const wtLabel=g=>g==null?'':(g<1000?`${g} g`:`${(g/1000).toFixed(1).replace('.',',')} kg`);
+function wkRow(w){const x=WEEKS.find(r=>r[0]===w)||WEEKS[0];const g=GW[w];return {w,len:x[1],wt:g?wtLabel(g):(w<8?'< 1 g':w===8?'± 1 g':'± 2 g'),fruit:'sebesar '+x[2],j:x[3],i:x[4]}}
+const lerp=(a,b,t)=>a+(b-a)*t, clamp=(x,a,b)=>Math.max(a,Math.min(b,x)), f1=x=>x.toFixed(1);
+function scene(w){
+ w=clamp(w,4,40);const cx=150,cy=154;
+ const urx=Math.min(140,92+w*1.2),ury=urx*.94,frx=urx-14,fry=ury-14;
+ const sac=w<12?lerp(.34,1,(w-4)/8):1;
+ let out=`<ellipse cx="${cx}" cy="${cy}" rx="${urx}" ry="${ury}" fill="var(--wall)"/><ellipse cx="${cx}" cy="${cy}" rx="${frx}" ry="${fry}" fill="var(--wallin)"/>`;
+ out+=`<ellipse cx="${cx}" cy="${cy+4}" rx="${f1(frx*sac)}" ry="${f1(fry*sac)}" fill="var(--fluid)"/>`;
+ // plasenta di dinding kiri atas
+ const pa=-2.25,pr=clamp(4+w*.75,6,30);
+ const px=cx+Math.cos(pa)*(frx*Math.max(sac,.55)-pr*.25),py=cy+4+Math.sin(pa)*(fry*Math.max(sac,.55)-pr*.25);
+ if(w>=6)out+=`<ellipse cx="${f1(px)}" cy="${f1(py)}" rx="${f1(pr)}" ry="${f1(pr*.62)}" transform="rotate(${f1(pa*57.3+90)} ${f1(px)} ${f1(py)})" fill="var(--plac)"/>`;
+ let body='',s,rot,lb=[0,0],c0=[0,0];
+ if(w<5){s=1;rot=0;c0=[0,0];
+  body=`<circle r="15" fill="var(--fluid)" stroke="var(--skin2)" stroke-width="2"/><circle cx="-5" cy="-5" r="5" fill="var(--skin)"/><circle cx="1" cy="-7" r="4.5" fill="var(--skin)"/><circle cx="-1" cy="-1" r="4.5" fill="var(--skin)"/><circle cx="-7" cy="1" r="3.5" fill="var(--skin)"/>`;
+ }else if(w<8){s=lerp(.6,1.05,(w-5)/3);rot=8;c0=[8,2];lb=[20,22];
+  body=`<line x1="22" y1="14" x2="40" y2="30" stroke="var(--cord)" stroke-width="3"/><circle cx="44" cy="34" r="8" fill="var(--yolk)"/>
+  <path d="M-8,-24 C 14,-32 32,-10 25,10 C 19,27 2,33 -10,27 C -17,24 -15,18 -8,18 C 2,20 10,12 10,2 C 10,-10 0,-15 -10,-13 Z" fill="var(--skin)"/><circle cx="-4" cy="-16" r="${w>=7?13:11}" fill="var(--skin)"/>
+  <circle class="beat" cx="15" cy="1" r="4.4" fill="#e23d6b"/>
+  ${w>=6?`<ellipse cx="23" cy="-6" rx="4" ry="2.4" fill="var(--skin2)"/><ellipse cx="17" cy="20" rx="4" ry="2.4" fill="var(--skin2)"/>`:''}
+  ${w>=7?`<circle cx="1" cy="-19" r="1.8" fill="#6b2b3a"/>`:''}`;
+ }else{
+  const k=(w-8)/32,lf=Math.min(1,.35+(w-8)/9);
+  const hr=lerp(21,14.5,k),ry=lerp(16,30,k),rx=lerp(11,22,k),hx=7,hy=-ry-hr*.55;
+  const lw=lerp(4.5,9.5,k)*Math.max(.6,lf),lw2=lerp(6,14,k)*Math.max(.6,lf);
+  const knee=[rx+lerp(6,15,k)*lf,ry*.3],foot=[rx+2+4*lf,lerp(ry*.3,-ry*.38,lf)],hand=[hx+hr*.72,hy+hr*.98];
+  s=lerp(.62,1.3,Math.pow(k,.7));rot=w<=28?-8:w>=34?172:lerp(-8,172,(w-28)/6);
+  c0=[rx*.45,(hy-hr+ry)/2];lb=[rx*.55,ry*.2];
+  const sk='var(--skin)',sk2='var(--skin2)';
+  body=`<path d="M-2,${f1(ry*.7)} Q${f1(knee[0]-5)},${f1(ry*1.1)} ${f1(knee[0]-4)},${f1(knee[1]+3)} Q${f1(knee[0]-2)},${f1(foot[1]+2)} ${f1(foot[0]-5)},${f1(foot[1]+6)}" fill="none" stroke="${sk2}" stroke-width="${f1(lw2*.9)}" stroke-linecap="round"/>
+  <path d="M-3,${f1(-ry*.5)} Q${f1(hx+6)},${f1(-ry*.1)} ${f1(hand[0]-4)},${f1(hand[1]+5)}" fill="none" stroke="${sk2}" stroke-width="${f1(lw*.9)}" stroke-linecap="round"/>
+  <ellipse cx="0" cy="0" rx="${f1(rx)}" ry="${f1(ry)}" transform="rotate(-12)" fill="${sk}"/>
+  <ellipse cx="${f1(hx*.6)}" cy="${f1(-ry*.82)}" rx="${f1(rx*.72)}" ry="${f1(hr*.5)}" fill="${sk}"/>
+  <circle cx="${hx}" cy="${f1(hy)}" r="${f1(hr)}" fill="${sk}"/>
+  <ellipse cx="${f1(-rx*.35)}" cy="${f1(-ry*.35)}" rx="${f1(rx*.35)}" ry="${f1(ry*.35)}" fill="#fff" opacity=".18"/>
+  <path d="M2,${f1(ry*.75)} Q${f1(knee[0]+2)},${f1(ry*1.05)} ${f1(knee[0])},${f1(knee[1])} Q${f1(knee[0]+3)},${f1(foot[1]+1)} ${f1(foot[0])},${f1(foot[1])}" fill="none" stroke="${sk}" stroke-width="${f1(lw2)}" stroke-linecap="round"/>
+  <ellipse cx="${f1(foot[0]+lw2*.25)}" cy="${f1(foot[1])}" rx="${f1(lw2*.55)}" ry="${f1(lw2*.38)}" transform="rotate(-35 ${f1(foot[0])} ${f1(foot[1])})" fill="${sk}"/>
+  <path d="M4,${f1(-ry*.48)} Q${f1(hx+hr*.2+10)},${f1(-ry*.12)} ${f1(hand[0])},${f1(hand[1])}" fill="none" stroke="${sk}" stroke-width="${f1(lw)}" stroke-linecap="round"/>
+  <circle cx="${f1(hand[0])}" cy="${f1(hand[1])}" r="${f1(lw*.68)}" fill="${sk}"/>
+  <path d="M${f1(hx+hr*.25)},${f1(hy-hr*.08)} q${f1(hr*.16)},${f1(hr*.14)} ${f1(hr*.32)},0" fill="none" stroke="#7a3a42" stroke-width="${f1(Math.max(1,hr*.07))}" stroke-linecap="round"/>
+  <path d="M${f1(hx-hr*.32)},${f1(hy-hr*.12)} a${f1(hr*.18)},${f1(hr*.22)} 0 1 0 ${f1(hr*.05)},${f1(hr*.4)}" fill="none" stroke="${sk2}" stroke-width="${f1(Math.max(1.2,hr*.09))}" stroke-linecap="round"/>
+  <circle cx="${f1(hx+hr*.97)}" cy="${f1(hy+hr*.18)}" r="${f1(hr*.13)}" fill="${sk}"/>
+  <circle cx="${f1(hx+hr*.55)}" cy="${f1(hy+hr*.32)}" r="${f1(hr*.18)}" fill="#e9577f" opacity=".22"/>
+  ${w>=26?`<path d="M${f1(hx-hr*.5)},${f1(hy-hr*.8)} q${f1(hr*.3)},${f1(-hr*.3)} ${f1(hr*.6)},${f1(-hr*.15)} M${f1(hx-hr*.1)},${f1(hy-hr*.95)} q${f1(hr*.3)},${f1(-hr*.25)} ${f1(hr*.6)},0" fill="none" stroke="var(--plum)" stroke-width="${f1(hr*.08)}" stroke-linecap="round" opacity=".45"/>`:''}`;
+ }
+ const R=rot*Math.PI/180,co=Math.cos(R),si=Math.sin(R);
+ const tf=(p)=>[s*(p[0]*co-p[1]*si),s*(p[0]*si+p[1]*co)];
+ const cc=tf(c0),tx=cx-cc[0],ty=cy+6-cc[1];
+ if(w>=8){const b=tf(lb),bx=tx+b[0],by=ty+b[1];const mx=(bx+px)/2,my=(by+py)/2;
+  out+=`<path d="M${f1(bx)},${f1(by)} Q${f1(mx+30)},${f1(my+20)} ${f1(mx)},${f1(my)} T${f1(px)},${f1(py)}" fill="none" stroke="var(--cord)" stroke-width="${f1(2+s*3)}" stroke-linecap="round"/><path d="M${f1(bx)},${f1(by)} Q${f1(mx+30)},${f1(my+20)} ${f1(mx)},${f1(my)} T${f1(px)},${f1(py)}" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="${f1(1+s)}" stroke-dasharray="3 4"/>`}
+ out+=`<g class="f" transform="translate(${f1(tx)} ${f1(ty)}) rotate(${f1(rot)}) scale(${s.toFixed(3)})">${body}</g>`;
+ return out;
+}
+let jw=null,play=null;
+const myWeek=()=>{const r=ev(P);return r.valid?clamp(r.w,4,40):20};
+function janin(w){
+ jw=clamp(Math.round(w),4,40);const d=wkRow(jw),tri=jw<14?1:jw<28?2:3;
+ document.getElementById('scene').innerHTML=scene(jw);
+ document.getElementById('scene').setAttribute('aria-label',`Ilustrasi janin minggu ke-${jw}`);
+ document.getElementById('j-range').value=jw;
+ const mine=ev(P);const isMe=mine.valid&&clamp(mine.w,4,40)===jw;
+ document.getElementById('j-wk').innerHTML=`${jw}<small>minggu${isMe?' · minggu Anda':''}</small>`;
+ document.getElementById('j-tri').textContent=`Trimester ${['I','II','III'][tri-1]}`;
+ document.getElementById('j-facts').innerHTML=`<div><span>Panjang</span><b>${d.len}</b></div><div><span>Berat</span><b>${d.wt}</b></div><div><span>Kira-kira</span><b style="white-space:normal;font-size:14px">${d.fruit}</b></div>`;
+ document.getElementById('j-text').innerHTML=`<dt>Janin</dt><dd>${d.j} ${c('S16')}</dd><dt>Ibu</dt><dd>${d.i} ${c('S3')}</dd>`;
+ document.querySelectorAll('#j-tris button').forEach((b,i)=>b.classList.toggle('on',i===tri-1));
+ drawChart();
+}
+function stopPlay(){if(play){clearInterval(play);play=null;const b=document.getElementById('j-play');if(b)b.textContent='Putar simulasi'}}
+function drawChart(){
+ const svg=document.getElementById('j-chart');const W=svg.clientWidth,H=svg.clientHeight;if(!W||!H)return;
+ const m={l:42,r:14,t:30,b:30},iw=W-m.l-m.r,ih=H-m.t-m.b;const ks=Object.keys(GW).map(Number);
+ const X=w=>m.l+(w-10)/30*iw,Y=g=>m.t+ih-(g/4000)*ih;
+ const line=ks.map((w,i)=>`${i?'L':'M'}${f1(X(w))},${f1(Y(GW[w]))}`).join('');
+ const xt=W<520?[12,20,28,36]:[10,14,20,24,28,32,36,40];
+ let g=[0,1000,2000,3000,4000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${f1(Y(v))}" y2="${f1(Y(v))}" stroke="var(--line)"/><text x="${m.l-8}" y="${f1(Y(v)+4)}" text-anchor="end" font-size="12" fill="var(--soft)">${v/1000} kg</text>`).join('');
+ g+=xt.map(w=>`<text x="${f1(X(w))}" y="${H-10}" text-anchor="middle" font-size="12" fill="var(--soft)">${w} mg</text>`).join('');
+ g+=[[14,'var(--rose2)'],[28,'var(--rose2)']].map(([w])=>`<line x1="${f1(X(w))}" x2="${f1(X(w))}" y1="${m.t}" y2="${m.t+ih}" stroke="var(--rose)" stroke-opacity=".35" stroke-dasharray="3 4"/>`).join('');
+ g+=`<text x="${f1(X(12))}" y="16" text-anchor="middle" font-size="12" fill="var(--soft)">TM I</text><text x="${f1(X(21))}" y="16" text-anchor="middle" font-size="12" fill="var(--soft)">TM II</text><text x="${f1(X(34))}" y="16" text-anchor="middle" font-size="12" fill="var(--soft)">TM III</text>`;
+ g+=`<path d="${line}L${f1(X(40))},${f1(Y(0))}L${f1(X(10))},${f1(Y(0))}Z" fill="var(--rose)" opacity=".12"/><path d="${line}" fill="none" stroke="var(--rose)" stroke-width="2.5"/>`;
+ if(jw&&GW[jw]){const x=X(jw),y=Y(GW[jw]);const lab=`${jw} mg: ${wtLabel(GW[jw])}`;const anchor=x>W-110?'end':x<m.l+60?'start':'middle';
+  g+=`<circle cx="${f1(x)}" cy="${f1(y)}" r="6" fill="var(--rose)" stroke="var(--card)" stroke-width="2.5"/><text x="${f1(x)}" y="${f1(Math.max(m.t+12,y-12))}" text-anchor="${anchor}" font-size="13" font-weight="700" fill="var(--ink)">${lab}</text>`}
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.innerHTML=g;
+}
+const jro=new ResizeObserver(()=>drawChart());jro.observe(document.getElementById('j-fig'));
+document.getElementById('j-range').oninput=e=>{stopPlay();janin(+e.target.value)};
+document.getElementById('j-prev').onclick=()=>{stopPlay();janin(jw-1)};
+document.getElementById('j-next').onclick=()=>{stopPlay();janin(jw+1)};
+document.getElementById('j-me').onclick=()=>{stopPlay();janin(myWeek())};
+document.getElementById('j-tris').onclick=e=>{const b=e.target.closest('button');if(b){stopPlay();janin(+b.dataset.w)}};
+document.getElementById('j-play').onclick=e=>{if(play){stopPlay();return}if(jw>=40)janin(4);e.target.textContent='Jeda';play=setInterval(()=>{if(jw>=40){stopPlay();return}janin(jw+1)},700)};
+
+/* ---------- CATAT: SUSU, OBAT, MAKANAN ---------- */
+const IKEY='sahabat-bumil-items-v1',JKEY='sahabat-bumil-jam-v1';
+let ITEMS=[];try{ITEMS=JSON.parse(localStorage.getItem(IKEY)||'[]')}catch(e){ITEMS=[]}
+const saveItems=()=>{try{localStorage.setItem(IKEY,JSON.stringify(ITEMS))}catch(e){}};
+const JDEF={bangun:'05:30',sarapan:'07:00',siang:'12:30',malam:'18:30',tidur:'21:30'};
+let JAM={...JDEF};try{Object.assign(JAM,JSON.parse(localStorage.getItem(JKEY)||'{}'))}catch(e){}
+const t2m=s=>{const [h,m]=String(s).split(':').map(Number);return h*60+(m||0)};
+const m2t=m=>{m=((Math.round(m)%1440)+1440)%1440;return `${pad(Math.floor(m/60))}:${pad(m%60)}`};
+const J=()=>({bangun:t2m(JAM.bangun),sarapan:t2m(JAM.sarapan),siang:t2m(JAM.siang),malam:t2m(JAM.malam),tidur:t2m(JAM.tidur)});
+const slotT=(expr,j)=>{const m=expr.match(/^([a-z]+)([+-]\d+)?$/);return j[m[1]]+(m[2]?+m[2]:0)};
+const SLOTS={sarapan:['Sarapan','sarapan'],selpagi:['Selingan pagi','sarapan+150'],siang:['Makan siang','siang'],selsore:['Selingan sore','siang+180'],malam:['Makan malam','malam'],selmalam:['Selingan malam','malam+120']};
+const norm=s=>' '+String(s).toLowerCase().replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ')+' ';
+const has=(n,ks)=>ks.some(k=>n.includes(k));
+
+const MEDS=[
+ {c:'besi',k:['ttd','tambah darah',' fe ','ferro','fero','sulfas','zat besi','iron','sangobion','maltofer'],lv:'ok',t:'Tablet tambah darah / zat besi',p:[['Mencegah dan mengobati anemia. Dosis pencegahan 1 tablet (60 mg besi + 400 mcg asam folat) per hari, minimal 90 tablet selama hamil.',['S3','S6']],['Tinja hitam dan sembelit ringan itu normal; jangan dihentikan sendiri.',['S9']]]},
+ {c:'folat',k:['asam folat','folic','folat'],lv:'ok',t:'Asam folat',p:[['Mencegah cacat tabung saraf; kebutuhan 600 mcg/hari selama hamil.',['S4','S6']]]},
+ {c:'kalsium',k:['kalsium','calcium','kalk','cal 95','calc'],lv:'ok',t:'Kalsium',p:[['Membantu tulang janin dan menurunkan risiko preeklampsia pada ibu dengan asupan kalsium rendah (WHO: 1,5–2 g/hari dibagi 3).',['S11']],['Harus berjarak minimal 2 jam dari zat besi.',['S11','S6']]]},
+ {c:'vitd',k:['vitamin d','vit d','kolekalsiferol','cholecalciferol'],lv:'ok',t:'Vitamin D',p:[['Aman sesuai dosis dari bidan/dokter; membantu penyerapan kalsium.',['S6']]]},
+ {c:'multi',k:['multivitamin','prenatal','vitamin hamil','multi vitamin','elevit','obimin','prenagen tablet'],lv:'ok',t:'Multivitamin hamil',p:[['Boleh sesuai anjuran. Periksa labelnya: bila sudah berisi zat besi atau asam folat, tanyakan apakah TTD tetap diminum agar tidak dobel.',['S6']],['Hindari vitamin A dosis tinggi (lebih dari 10.000 IU per hari).',['S6']]]},
+ {c:'dha',k:['dha','omega','minyak ikan','fish oil'],lv:'ok',t:'DHA / omega-3',p:[['Untuk otak dan mata janin; kebutuhan 200–300 mg/hari, juga bisa dari ikan rendah merkuri 2–3 kali seminggu.',['S12']]]},
+ {c:'b6',k:['b6','piridoksin','pyridoxin'],lv:'ok',t:'Vitamin B6',p:[['Lini pertama untuk mual-muntah kehamilan, sesuai dosis bidan/dokter.',['S9']]]},
+ {c:'aspirin',k:['aspirin','asetilsalisilat','aspilet','acetylsalicyl'],lv:'warn',rx:1,t:'Aspirin dosis rendah',p:[['Hanya untuk ibu berisiko preeklampsia dan hanya dengan resep dokter; biasanya mulai 12–16 minggu, diminum malam hari, dihentikan sekitar 36 minggu.',['S14']],['Aspirin dosis tinggi (pereda nyeri) tidak boleh diminum saat hamil.',['S19']]]},
+ {c:'antihipertensi',k:['metildopa','methyldopa','dopamet','nifedipin','nifedipine','adalat','labetalol'],lv:'ok',rx:1,t:'Obat tekanan darah yang dipakai saat hamil',p:[['Termasuk obat yang dipakai untuk hipertensi kehamilan. Minum teratur sesuai resep; jangan berhenti sendiri.',['S14']],['Tetap ukur tekanan darah dan waspadai sakit kepala hebat, pandangan kabur, nyeri ulu hati.',['S14','S3']]]},
+ {c:'aceiarb',k:['kaptopril','captopril','lisinopril','ramipril','enalapril','valsartan','losartan','candesartan','irbesartan','telmisartan','olmesartan'],lv:'bad',rx:1,t:'Golongan ACE inhibitor / ARB',p:[['Obat golongan ini berisiko merusak ginjal janin, terutama di trimester II–III. Biasanya diganti dengan obat lain saat hamil.',['S19','S14']],['Jangan berhenti mendadak tanpa obat pengganti: hubungi dokter hari ini.',['S14']]]},
+ {c:'metformin',k:['metformin','glucophage'],lv:'ok',rx:1,t:'Metformin',p:[['Dipakai untuk diabetes saat hamil sesuai dokter; diminum bersama atau sesudah makan.',['S9']]]},
+ {c:'insulin',k:['insulin','novorapid','lantus','levemir','humulin','apidra'],lv:'ok',rx:1,t:'Insulin',p:[['Obat utama diabetes gestasional bila diet tidak cukup. Suntik sesuai jam dan dosis dari dokter; pantau gula darah.',['S9','S13']],['Kenali tanda gula rendah: gemetar, keringat dingin, lemas. Sediakan permen atau teh manis.',['S9']]]},
+ {c:'levo',k:['levotiroksin','levothyroxine','levotiroxin','euthyrox','thyrax','tiroksin'],lv:'ok',rx:1,t:'Levotiroksin (obat tiroid)',p:[['Kebutuhan sering naik saat hamil; kontrol fungsi tiroid sesuai dokter.',['S18']],['Diminum saat perut kosong 30–60 menit sebelum sarapan, berjarak 4 jam dari zat besi, kalsium, dan susu.',['S18']]]},
+ {c:'antasida',k:['antasida','antacid','promag','mylanta','polysilane','magasida','gaviscon'],lv:'ok',t:'Antasida (obat maag)',p:[['Boleh untuk nyeri ulu hati sesuai anjuran; berjarak 2 jam dari zat besi.',['S9','S6']]]},
+ {c:'parasetamol',k:['parasetamol','paracetamol','panadol','sanmol','tempra','pamol','acetaminophen'],lv:'ok',prn:1,t:'Parasetamol',p:[['Pilihan pereda demam dan nyeri saat hamil. Minum hanya bila perlu, sesuai dosis di kemasan atau resep.',['S9']],['Demam 38°C atau lebih, atau nyeri hebat, tetap perlu diperiksa.',['S3']]]},
+ {c:'antibiotik',k:['amoksisilin','amoxicillin','amoxsan','sefaleksin','cephalexin','cefadroxil','sefadroksil','ampisilin','ampicillin','azitromisin','azithromycin','eritromisin','nitrofurantoin','cefixime','sefiksim'],lv:'ok',rx:1,t:'Antibiotik',p:[['Antibiotik ini umum dipakai saat hamil bila diresepkan. Habiskan sesuai resep dan minum dengan jarak waktu yang rata.',['S9']]]},
+ {c:'progesteron',k:['progesteron','progesterone','duphaston','didrogesteron','dydrogesterone','cygest','utrogestan'],lv:'ok',rx:1,t:'Progesteron',p:[['Dipakai pada kondisi tertentu (misalnya mencegah persalinan prematur) sesuai dokter Sp.OG.',['S9']]]},
+ {c:'nsaid',k:['ibuprofen','proris','asam mefenamat','mefenamat','ponstan','diklofenak','diclofenac','voltaren','cataflam','ketoprofen','piroksikam','piroxicam','naproksen','naproxen','meloksikam','meloxicam','ketorolak'],lv:'bad',t:'Obat antinyeri golongan NSAID',p:[['Dihindari saat hamil, terutama mulai 20 minggu: dapat mengganggu ginjal janin dan mengurangi air ketuban. Untuk nyeri/demam pilih parasetamol, kecuali dokter memutuskan lain.',['S19','S9']]]},
+ {c:'bahaya',k:['isotretinoin','retinoid','acnetane','warfarin','simarc','valproat','valproic','depakote','misoprostol','cytotec','tetrasiklin','tetracycline','doksisiklin','doxycycline','minosiklin','metotreksat','methotrexate'],lv:'bad',rx:1,t:'Obat berisiko tinggi bagi janin',p:[['Obat ini diketahui dapat menyebabkan cacat janin, keguguran, atau kontraksi. Jangan diminum kecuali dokter Sp.OG secara khusus memutuskannya untuk Anda.',['S19']],['Bila sudah terlanjur diminum, segera beri tahu dokter.',['S19']]]},
+ {c:'obatcacing',k:['albendazol','albendazole','mebendazol','pirantel','pyrantel','combantrin'],lv:'warn',t:'Obat cacing',p:[['Albendazol/mebendazol dihindari di trimester I; sesudahnya hanya sesuai anjuran tenaga kesehatan (program di daerah cacingan).',['S19','S6']]]},
+ {c:'jamu',k:['jamu','herbal','temulawak','sambiloto','daun sirih minum','pegagan'],lv:'warn',t:'Jamu dan herbal',p:[['Keamanan kebanyakan jamu saat hamil belum terbukti; sebagian memicu kontraksi atau merusak hati. Minum hanya setelah disetujui bidan/dokter.',['S9','S3']]]}
+];
+const FOOD=[
+ {k:['bir','wine','tuak','arak','alkohol','ciu','sake','soju','whisky','vodka','anggur merah'],lv:'bad',p:['Mengandung alkohol. Tidak ada batas aman saat hamil; dapat menyebabkan cacat dan gangguan otak janin.',['S6']]},
+ {k:['mentah','setengah matang','sushi','sashimi','tartar','rare','medium','lawar','ceviche','telur mentah','tiram mentah','kerang mentah'],lv:'bad',p:['Mentah atau setengah matang: risiko toksoplasma, Salmonella, dan Listeria. Masak sampai matang sempurna.',['S12','S15']]},
+ {k:['susu segar perah','susu perah','susu mentah','brie','camembert','keju biru','blue cheese','feta'],lv:'bad',p:['Tidak dipasteurisasi atau keju lunak: risiko Listeria. Pilih susu pasteurisasi/UHT dan keju keras.',['S12']]},
+ {k:['hiu','todak','swordfish','marlin','king mackerel','tilefish','tuna sirip','bigeye'],lv:'bad',p:['Ikan tinggi merkuri yang dapat merusak saraf janin. Ganti dengan kembung, sarden, lele, nila, atau salmon.',['S12']]},
+ {k:['salami','sosis dingin','ham dingin','daging asap dingin','smoked salmon'],lv:'warn',p:['Daging olahan dingin berisiko Listeria; panaskan sampai mengepul sebelum dimakan.',['S12']]},
+ {k:['hati '],lv:'warn',p:['Hati kaya zat besi tetapi sangat tinggi vitamin A; cukup porsi kecil 1–2 kali seminggu.',['S6']]},
+ {k:['kopi','espresso','cappuccino','latte','teh','cola','coca','soda','minuman energi','kratingdaeng','extra joss'],lv:'warn',cat:'kafein',p:['Mengandung kafein: batasi maksimal 200 mg/hari (sekitar 1–2 cangkir kopi). Jangan diminum bersamaan dengan TTD.',['S6']]},
+ {k:['jamu','herbal'],lv:'warn',p:['Jamu dan herbal belum terbukti aman saat hamil; tanyakan bidan/dokter dulu.',['S9']]},
+ {k:['ikan asin','mi instan','mie instan','indomie','keripik','kerupuk','kalengan','sarden kaleng','kornet','cemilan asin'],lv:'info',cat:'asin',p:['Tinggi garam; boleh sesekali, jangan setiap hari.',['S4']]},
+ {k:['gorengan','goreng','fried'],lv:'info',cat:'gorengan',p:['Tinggi lemak; pilih lebih sering direbus, dikukus, atau dipanggang.',['S4']]},
+ {k:['manis','boba','kue','donat','martabak manis','sirup','permen','cokelat','coklat','es krim','soda','bubble tea','gula'],lv:'info',cat:'manis',p:['Tinggi gula; batasi agar kenaikan berat dan gula darah terkendali.',['S9']]},
+ {k:['nanas','durian','kambing','air es','es batu','mangga muda'],lv:'info',p:['Sering disebut pantangan, tetapi tidak ada bukti kuat bahwa makanan ini menyebabkan keguguran bila dimakan dalam porsi wajar dan matang. Durian tinggi gula dan kalori, jadi secukupnya.',['S4']]},
+ {k:['daging','sapi','hati','kerang','ayam','ikan','telur','bebek','udang','cumi'],lv:'ok',cat:'protein',p:['Lauk hewani: sumber protein dan zat besi yang mudah diserap. Pastikan dimasak matang.',['S4','S6']]},
+ {k:['tempe','tahu','kacang','kedelai','edamame'],lv:'ok',cat:'protein',p:['Protein nabati, zat besi, dan kalsium (tahu).',['S4']]},
+ {k:['bayam','kelor','kangkung','brokoli','sayur','daun singkong','katuk','sawi','buncis','wortel','labu'],lv:'ok',cat:'sayur',p:['Sayur: serat, folat, dan zat besi nabati. Isi separuh piring dengan sayur dan buah.',['S3','S4']]},
+ {k:['jeruk','jambu','pepaya','pisang','apel','buah','mangga','semangka','melon','alpukat','tomat','stroberi','kiwi'],lv:'ok',cat:'buah',p:['Buah: vitamin C membantu penyerapan zat besi; serat mencegah sembelit.',['S4','S6']]},
+ {k:['nasi','ubi','kentang','jagung','roti','oat','singkong','mi','bihun'],lv:'ok',cat:'pokok',p:['Makanan pokok sumber energi; porsi sesuai Isi Piringku.',['S3']]},
+ {k:['susu','yogurt','yoghurt','keju'],lv:'ok',cat:'susu',p:['Sumber kalsium dan protein (pastikan dipasteurisasi). Jauhkan 2 jam dari TTD.',['S4','S6']]},
+ {k:['teri','sarden','kembung','lele','nila','salmon','bandeng','tongkol'],lv:'ok',cat:'ikanbaik',p:['Ikan rendah merkuri: sumber DHA untuk otak janin; baik 2–3 kali seminggu.',['S12']]}
+];
+const IRONK=['daging','sapi','hati','kerang','bayam','kelor','ikan','tempe','kacang merah','ayam','telur','daun singkong'];
+const LV={ok:0,info:1,warn:2,bad:3};
+const worst=a=>a.reduce((m,x)=>LV[x]>LV[m]?x:m,'ok');
+const tagTxt={ok:'Aman dan dianjurkan',info:'Boleh dengan catatan',warn:'Hati-hati',bad:'Tidak dianjurkan'};
+const tagCls={ok:'ok',info:'na',warn:'warn',bad:'bad'};
+const medOf=n=>MEDS.find(m=>has(n,m.k));
+function analyze(it,r){
+ const n=norm(it.name),P2=[],lvs=[];let cat='lain',title='';
+ const kur=r.kek||r.imtCat==='kurus'||r.gainSt==='kurang',lebih=r.gainSt==='lebih'||r.imtCat==='obesitas'||r.imtCat==='lebih';
+ if(it.type==='obat'){
+  const m=medOf(n);
+  if(m){cat=m.c;title=m.t;lvs.push(m.lv);m.p.forEach(x=>P2.push(x));
+   if(m.rx&&it.by==='sendiri'){lvs.push('warn');P2.push(['Obat ini seharusnya diminum dengan resep. Tunjukkan ke bidan/dokter sebelum melanjutkan.',['S9']])}
+   if(m.c==='nsaid'&&r.valid&&r.w>=20)P2.push([`Usia kehamilan Anda ${r.w} minggu, sehingga risikonya lebih tinggi.`,['S19']]);
+   if(m.c==='obatcacing'&&r.valid&&r.tri===1){lvs.push('bad');P2.push(['Anda sedang di trimester I: tunda obat cacing.',['S19']])}
+   if(m.c==='besi'&&(r.anemia==='sedang'||r.anemia==='berat'))P2.push([`Hb Anda ${n1(r.hb)} g/dL: dosis pengobatan bisa 2 tablet atau lebih per hari, ikuti resep. Cek ulang Hb 2–4 minggu lagi.`,['S9','S7']]);
+   if(m.c==='kalsium'&&r.valid&&r.w<20)P2.push(['Anjuran WHO untuk pencegahan preeklampsia dimulai sejak 20 minggu; ikuti anjuran bidan/dokter Anda.',['S11']]);
+   if(m.c==='aspirin'&&!r.ht&&it.by==='sendiri'){lvs.push('bad');P2.push(['Jangan minum aspirin atas inisiatif sendiri.',['S14']])}
+   if(m.c==='folat'&&ITEMS.some(x=>x.type==='obat'&&medOf(norm(x.name))?.c==='besi'))P2.push(['TTD Anda sudah berisi 400 mcg asam folat; tanyakan apakah tambahan ini masih perlu.',['S3']]);
+   if(m.c==='multi'&&ITEMS.some(x=>x.type==='obat'&&medOf(norm(x.name))?.c==='besi'))P2.push(['Anda juga mencatat TTD; tunjukkan keduanya ke bidan agar zat besi tidak berlebihan.',['S6']]);
+  }else{lvs.push('info');title='Belum ada di daftar aplikasi';P2.push(['Obat ini belum dikenali aplikasi. Pastikan diresepkan bidan/dokter yang tahu Anda hamil, dan tanyakan ke apoteker apakah aman untuk ibu hamil. Aplikasi tetap menjadwalkannya sesuai aturan yang Anda isi.',['S9','S3']])}
+ }else if(it.type==='susu'){
+  cat='susu';title='Susu';
+  if(has(n,[' mentah',' perah',' segar perah'])){lvs.push('bad');P2.push(['Susu yang tidak dipasteurisasi berisiko Listeria. Pilih susu pasteurisasi atau UHT, atau rebus sampai mendidih.',['S12']])}
+  else{lvs.push('ok');P2.push(['Sumber kalsium dan protein; membantu memenuhi kebutuhan kalsium 1.200 mg/hari.',['S4']])}
+  if(r.anemia)P2.push(['Anda anemia: susu tidak diminum bersamaan dengan TTD. Jadwal otomatis memberi jarak 2 jam.',['S6']]);
+  if(r.gdm){lvs.push('warn');P2.push(['Gula darah Anda tinggi: pilih susu tanpa gula atau rendah gula, dan hitung sebagai bagian karbohidrat.',['S9','S13']])}
+  if(lebih&&+it.freq>=2){lvs.push('info');P2.push(['Kenaikan berat Anda di atas target: cukup 1–2 gelas per hari, tanpa gula tambahan.',['S8']])}
+  if(kur)P2.push(['Status gizi Anda kurang: 2 gelas per hari membantu menambah energi dan protein.',['S4','S3']]);
+  if(has(n,[' hamil',' ibu ',' prenatal',' mom']))P2.push(['Susu ibu hamil umumnya sudah berisi vitamin dan mineral. Bila juga minum multivitamin, tunjukkan keduanya ke bidan agar tidak berlebihan.',['S6']]);
+ }else{
+  cat='makan';title='Makanan';const hit=FOOD.filter(f=>has(n,f.k));
+  hit.forEach(f=>{lvs.push(f.lv);P2.push(f.p);if(f.cat)cat=f.cat==='kafein'?'kafein':cat});
+  if(!hit.length){lvs.push('info');P2.push(['Belum ada di daftar aplikasi. Pastikan dimasak matang, bersih, dan masuk Isi Piringku.',['S3']])}
+  if(r.anemia&&has(n,IRONK))P2.push([`Baik untuk Hb Anda (${n1(r.hb)} g/dL). Makan bersama buah sumber vitamin C.`,['S6','S7']]);
+  if(r.anemia&&hit.some(f=>f.cat==='kafein'))P2.push(['Anda anemia: teh dan kopi menghambat penyerapan zat besi; minum 2 jam setelah makan atau TTD.',['S6']]);
+  if(r.gdm&&hit.some(f=>f.cat==='manis')){lvs.push('warn');P2.push(['Gula darah Anda tinggi: hindari atau batasi makanan manis ini.',['S9','S13']])}
+  if(r.ht&&hit.some(f=>f.cat==='asin')){lvs.push('warn');P2.push(['Tekanan darah Anda tinggi: batasi makanan sangat asin.',['S14']])}
+  if(lebih&&hit.some(f=>f.cat==='gorengan'||f.cat==='manis')){lvs.push('warn');P2.push(['Kenaikan berat Anda di atas target: kurangi makanan ini.',['S8']])}
+  if(kur&&hit.some(f=>['protein','susu','pokok','ikanbaik'].includes(f.cat)))P2.push(['Status gizi Anda kurang: makanan ini membantu; tambah porsinya.',['S4','S3']]);
+ }
+ const lv=worst(lvs);
+ return {lv,cat,title,points:P2};
+}
+const PRIO={levo:0,besi:1,antibiotik:2,kalsium:5,susu:6};
+const CAT={
+ levo:{pref:{1:['bangun']},why:'Perut kosong, 30–60 menit sebelum sarapan, dan 4 jam dari zat besi, kalsium, susu.',s:['S18']},
+ besi:{pref:{1:['tidur-30'],2:['sarapan-60','tidur-30'],3:['sarapan-60','siang-90','tidur-30']},why:'Berjarak minimal 2 jam dari susu, kalsium, antasida, teh, dan kopi agar zat besi terserap baik.',s:['S6','S3']},
+ kalsium:{pref:{1:['siang'],2:['sarapan','siang'],3:['sarapan','siang','malam']},why:'Bersama makan, berjarak minimal 2 jam dari zat besi.',s:['S11']},
+ susu:{pref:{1:['sarapan+150'],2:['sarapan+150','siang+180'],3:['sarapan+150','siang+180','malam+90'],4:['bangun','sarapan+150','siang+180','malam+90']},why:'Di waktu selingan, berjarak 2 jam dari zat besi.',s:['S6','S4']},
+ aspirin:{pref:{1:['tidur-30']},why:'Aspirin dosis rendah dianjurkan diminum malam hari.',s:['S14']},
+ metformin:{pref:{1:['malam+15'],2:['sarapan+15','malam+15'],3:['sarapan+15','siang+15','malam+15']},why:'Bersama atau sesudah makan untuk mengurangi mual.',s:['S9']},
+ insulin:{pref:{1:['tidur-30'],2:['sarapan-15','malam-15'],3:['sarapan-15','siang-15','malam-15'],4:['sarapan-15','siang-15','malam-15','tidur-30']},why:'Disesuaikan dengan jam makan; ikuti jam dan dosis persis dari dokter.',s:['S9']},
+ antihipertensi:{pref:{1:['sarapan'],2:['sarapan','malam'],3:['bangun+30','siang','tidur-30']},why:'Pada jam yang sama setiap hari agar tekanan darah stabil.',s:['S14']},
+ progesteron:{pref:{1:['tidur-30'],2:['bangun+30','tidur-30']},why:'Pada jam yang sama setiap hari sesuai resep.',s:['S9']},
+ antasida:{pref:{1:['siang+60'],2:['siang+60','malam+60'],3:['sarapan+60','siang+60','malam+60']},why:'Satu jam setelah makan, berjarak 2 jam dari zat besi.',s:['S9','S6']},
+ b6:{pref:{1:['tidur-30'],2:['sarapan','tidur-30'],3:['sarapan','siang','tidur-30']},why:'Sesuai anjuran untuk mual; dosis malam membantu mual pagi.',s:['S9']},
+ dha:{pref:{1:['siang']},why:'Bersama makan agar lebih mudah diserap.',s:['S12']},
+ vitd:{pref:{1:['siang']},why:'Bersama makan yang mengandung lemak.',s:['S6']},
+ multi:{pref:{1:['siang']},why:'Bersama makan; berjarak 2 jam dari TTD karena biasanya berisi kalsium.',s:['S6']},
+ folat:{pref:{1:['sarapan']},why:'Kapan saja setiap hari; dijadwalkan saat sarapan agar tidak lupa.',s:['S6']}
+};
+const GAPS=[['besi','kalsium',120],['besi','susu',120],['besi','antasida',120],['besi','kafein',120],['besi','multi',120],['levo','besi',240],['levo','kalsium',240],['levo','susu',240],['levo','antasida',240],['levo','multi',240],['levo','kafein',60]];
+const gapOf=(a,b)=>{const g=GAPS.find(x=>(x[0]===a&&x[1]===b)||(x[0]===b&&x[1]===a));return g?g[2]:0};
+const active=it=>{if(it.type==='makan'&&it.rep==='sekali')return it.date===iso(today());if(it.days){const end=add(parse(it.date),+it.days);return today()<end}return true};
+function prefFor(it,cat,f,j){
+ const c=CAT[cat];if(c&&c.pref[f])return c.pref[f];
+ const m=it.meal||'bebas',ML={1:['sarapan'],2:['sarapan','malam'],3:['sarapan','siang','malam'],4:['sarapan','siang','malam','tidur-30']}[f]||['sarapan'];
+ if(m==='sesudah')return ML.map(x=>x.includes('-')?x:x+'+15');
+ if(m==='bersama')return ML;
+ if(m==='sebelum')return ML.map(x=>x.includes('-')?x:x+'-30');
+ if(m==='kosong')return ['sarapan-60','siang-90','malam-90','tidur-30'].slice(0,f);
+ if(m==='malam'&&f===1)return ['tidur-30'];
+ if(cat==='antibiotik'||f>1){const st=j.bangun+30,iv=f>1?Math.min(24*60/f,(j.tidur-st)/(f-1)):0;return Array.from({length:f},(_,i)=>'bangun+'+Math.round(30+i*iv))}
+ return ['sarapan'];
+}
+function placeDoses(r,j){
+ const kur=r.kek||r.imtCat==='kurus'||r.gainSt==='kurang';
+ const list=[],act=ITEMS.filter(active);
+ act.filter(x=>x.type!=='makan').forEach(it=>{const a=analyze(it,r);if(it.freq==='prn')return;if(a.lv==='bad'&&it.type==='obat'&&it.by==='sendiri')return;list.push({it,a,cat:a.cat,f:Math.max(1,Math.min(4,+it.freq||1)),flag:a.lv==='bad'})});
+ const hasCat=c=>list.some(d=>d.cat===c);
+ if(!hasCat('besi'))list.push({def:1,cat:'besi',f:(r.anemia==='sedang'||r.anemia==='berat')?2:1,name:'Tablet Tambah Darah (TTD)',dose:(r.anemia==='sedang'||r.anemia==='berat')?'dosis pengobatan, bila diresepkan 2 kali':'1 tablet'});
+ if(r.valid&&r.w>=20&&!hasCat('kalsium'))list.push({def:1,cat:'kalsium',f:3,name:'Kalsium (bila diresepkan)',dose:'1 dosis'});
+ if(r.ht&&!hasCat('antihipertensi')&&!hasCat('aceiarb'))list.push({def:1,cat:'antihipertensi',f:2,name:'Obat tekanan darah (sesuai resep)',dose:'sesuai resep'});
+ const fixed=[];act.filter(x=>x.type==='makan').forEach(it=>{const a=analyze(it,r);if(a.cat==='kafein')fixed.push({cat:'kafein',t:slotT(SLOTS[it.slot][1],j)})});
+ list.sort((a,b)=>(PRIO[a.cat]??3)-(PRIO[b.cat]??3));
+ const placed=[...fixed],out=[];
+ const ok=(cat,t,own)=>placed.every(q=>Math.abs(q.t-t)>=gapOf(cat,q.cat))&&own.every(o=>Math.abs(o-t)>=150);
+ const offs=[0];for(let k=30;k<=600;k+=30)offs.push(k,-k);
+ list.forEach(d=>{
+  const prefs=d.it?prefFor(d.it,d.cat,d.f,j):(CAT[d.cat].pref[d.f]||CAT[d.cat].pref[1]);const own=[];
+  prefs.slice(0,d.f).forEach((p,i)=>{const base=slotT(p,j);let t=null;
+   for(const o of offs){const c=base+o;if(c<j.bangun-0||c>j.tidur)continue;if(ok(d.cat,c,own)){t=c;break}}
+   const conflict=t==null;if(conflict)t=base;own.push(t);placed.push({cat:d.cat,t});
+   const info=CAT[d.cat];const nm=d.it?d.it.name:d.name;const dose=d.it?d.it.dose:d.dose;
+   const ruleTxt=d.it&&d.it.meal&&d.it.meal!=='bebas'?{sesudah:'Sesudah makan.',sebelum:'Sebelum makan.',bersama:'Bersama makan.',kosong:'Saat perut kosong.',malam:'Malam sebelum tidur.'}[d.it.meal]+' ':'';
+   out.push({t,title:`${nm}${d.f>1?` (${i+1} dari ${d.f})`:''}`,body:`${dose?esc(dose)+'. ':''}${ruleTxt}${info?info.why:''}${conflict?' Jam ini bertabrakan dengan aturan jarak obat lain; tanyakan bidan/apoteker.':''}${d.flag?' <b style="color:var(--red)">Konfirmasi ke dokter hari ini sebelum melanjutkan obat ini.</b>':''}`,k:d.cat==='susu'?'susu':'obat',s:info?info.s:['S9'],user:!d.def,id:d.it?d.it.id:null})});
+ });
+ return out;
+}
+function foodsBySlot(r){const o={};ITEMS.filter(x=>x.type==='makan'&&active(x)).forEach(x=>{(o[x.slot]=o[x.slot]||[]).push(x)});return o}
+
+/* ----- tampilan Catat ----- */
+const SUG={susu:['Susu ibu hamil (bubuk)','Susu UHT','Susu pasteurisasi','Susu kedelai','Yogurt','Susu rendah lemak','Susu segar perah (mentah)'],
+ obat:['Tablet Tambah Darah (TTD)','Asam folat','Kalsium','Vitamin D','Multivitamin hamil','DHA / minyak ikan','Vitamin B6','Aspirin dosis rendah','Metildopa','Nifedipin','Metformin','Insulin','Levotiroksin','Antasida','Parasetamol','Amoksisilin','Progesteron','Ibuprofen','Asam mefenamat','Jamu'],
+ makan:['Nasi, ikan kembung, sayur bayam','Telur rebus','Daun kelor','Hati ayam','Tempe goreng','Sate setengah matang','Sushi mentah','Kopi','Teh manis','Ikan asin','Mi instan','Jeruk','Pepaya','Nanas','Durian','Daging kambing','Gorengan','Kerang rebus','Bubur kacang hijau']};
+let ctype='susu';
+const cEl=id=>document.getElementById(id);
+function setType(t){ctype=t;document.querySelectorAll('#c-type button').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
+ document.querySelectorAll('#c-form [data-for]').forEach(d=>d.hidden=!d.dataset.for.split(' ').includes(t));
+ cEl('c-list').innerHTML=SUG[t].map(x=>`<option value="${esc(x)}">`).join('');
+ cEl('c-name').placeholder={susu:'Contoh: Susu ibu hamil cokelat',obat:'Contoh: Tablet Tambah Darah',makan:'Contoh: Nasi, ikan kembung, sayur bayam'}[t];
+ cEl('c-dose').placeholder=t==='susu'?'Contoh: 1 gelas (200 mL)':'Contoh: 1 tablet 500 mg';}
+function itemCard(it,r,times){
+ const a=analyze(it,r);const typ={susu:'Susu',obat:'Obat/suplemen',makan:'Makanan'}[it.type];
+ const det=it.type==='makan'?`${SLOTS[it.slot][0]} · ${it.rep==='sekali'?'hari ini saja':'setiap hari'}`:`${it.dose?esc(it.dose)+' · ':''}${it.freq==='prn'?'bila perlu':it.freq+' kali sehari'}${it.type==='obat'?' · dari '+({dokter:'dokter',bidan:'bidan',sendiri:'inisiatif sendiri'}[it.by]):''}${it.days?` · ${it.days} hari`:''}`;
+ const jt=it.type==='makan'?m2t(slotT(SLOTS[it.slot][1],J())):(it.freq==='prn'?'Tidak dijadwalkan (bila perlu)':times.length?times.join(', '):(a.lv==='bad'&&it.by==='sendiri'?'Tidak dijadwalkan: tanyakan dokter dulu':'–'));
+ return `<div class="st ${tagCls[a.lv]} item" data-id="${it.id}"><div class="lab">${typ}${a.title&&it.type==='obat'?' · '+esc(a.title):''}</div><div class="val" style="font-size:19px;white-space:normal">${esc(it.name)}</div><div class="note">${det}</div><span class="tag">${tagTxt[a.lv]}</span>
+ <ul class="items ${a.lv==='bad'?'no':a.lv==='warn'?'do':''}" style="margin:4px 0">${a.points.map(p=>`<li><span>${p[0]} ${c(...p[1])}</span></li>`).join('')}</ul>
+ <p><b>Jadwal:</b> ${jt}${!active(it)?' (sudah selesai)':''}</p>
+ <div class="ctrl2">${sample?`<button type="button" class="ghost" data-ask="${it.id}">Tanya asisten</button>`:''}<button type="button" class="ghost" data-del="${it.id}">Hapus</button></div><div class="ans" id="ans-${it.id}"></div></div>`;
+}
+function renderCatat(r,doses){
+ const tm={};doses.filter(d=>d.id).forEach(d=>(tm[d.id]=tm[d.id]||[]).push(m2t(d.t)));
+ const list=[...ITEMS].reverse();
+ cEl('c-items').innerHTML=list.length?list.map(it=>itemCard(it,r,tm[it.id]||[])).join(''):'<p class="note">Belum ada catatan. Tambahkan susu, obat dari bidan/dokter, atau makanan di atas.</p>';
+ Object.keys(JDEF).forEach(k=>{const el=cEl('jam-'+k);if(el&&document.activeElement!==el)el.value=JAM[k]});
+}
+cEl('c-type').onclick=e=>{const b=e.target.closest('button');if(b)setType(b.dataset.t)};
+cEl('c-form').addEventListener('submit',e=>{e.preventDefault();const name=cEl('c-name').value.trim();if(!name)return;
+ const it={id:'i'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),type:ctype,name,date:iso(today())};
+ if(ctype!=='makan'){it.dose=cEl('c-dose').value.trim();it.freq=cEl('c-freq').value}
+ if(ctype==='obat'){it.meal=cEl('c-meal').value;it.by=cEl('c-by').value;const d=num(cEl('c-days').value);if(d)it.days=d}
+ if(ctype==='makan'){it.slot=cEl('c-slot').value;it.rep=cEl('c-rep').value}
+ ITEMS.push(it);saveItems();cEl('c-form').reset();setType(ctype);renderAll();
+ const card=document.querySelector(`.item[data-id="${it.id}"]`);
+ cEl('c-result').innerHTML=card?`<h2>Jawaban untuk "${esc(name)}"</h2>`+card.outerHTML.replace(/id="ans-/,'id="ansx-'):'';
+ cEl('c-result').scrollIntoView({block:'start'});
+});
+document.addEventListener('click',async e=>{
+ const d=e.target.closest('[data-del]');if(d){ITEMS=ITEMS.filter(x=>x.id!==d.dataset.del);saveItems();cEl('c-result').innerHTML='';renderAll();return}
+ const q=e.target.closest('[data-ask]');if(q&&sample){const it=ITEMS.find(x=>x.id===q.dataset.ask);if(!it)return;const r=ev(P),a=analyze(it,r);
+  const out=q.closest('.item').querySelector('.ans');out.textContent='Sedang menyiapkan jawaban…';q.disabled=true;
+  const prompt=`Anda asisten edukasi kesehatan ibu hamil di aplikasi "Panduan Kehamilan Istriku Tasya" untuk orang awam di Indonesia. Jawab dalam Bahasa Indonesia sederhana, maksimal 150 kata, poin dengan "-". Gunakan HANYA fakta dari PENGETAHUAN; beri kode sumber seperti [S6] pada setiap anjuran; jangan mengarang angka atau sumber. Jangan memberi dosis obat resep; dosis mengikuti bidan/dokter. Bila item berisiko, katakan dengan jelas dan sarankan menghubungi bidan/dokter. Akhiri dengan baris "Sumber:".
+DATA IBU: ${profileText(r)}
+ITEM: ${it.type} "${it.name}" ${it.dose||''} ${it.freq?it.freq+' kali/hari':''} ${it.meal?'aturan '+it.meal:''} ${it.by?'dari '+it.by:''}
+PENILAIAN APLIKASI: ${tagTxt[a.lv]}. ${a.points.map(p=>p[0]+' ['+p[1].join('][')+']').join(' ')}
+PENGETAHUAN:
+${KB()}
+PERTANYAAN: Jelaskan apakah item ini aman dan sesuai untuk saya, kapan sebaiknya dikonsumsi, dan apa yang perlu diperhatikan.`;
+  try{await sample(prompt,{cache:false,onText:({text})=>{out.textContent=text}})}catch(err){out.textContent=err&&err.code==='rate_limited'?'Asisten sedang sibuk, coba lagi sebentar lagi.':'Asisten tidak dapat menjawab saat ini. Penilaian di atas tetap berlaku.'}finally{q.disabled=false}}
+});
+Object.keys(JDEF).forEach(k=>{const el=cEl('jam-'+k);if(el)el.addEventListener('change',()=>{if(!el.value)return;JAM[k]=el.value;try{localStorage.setItem(JKEY,JSON.stringify(JAM))}catch(_){}renderAll()})});
+cEl('jam-reset').onclick=()=>{JAM={...JDEF};try{localStorage.removeItem(JKEY)}catch(_){}renderAll()};
+setType('susu');
+
+/* ---------- ALARM SUARA ---------- */
+const NAT=(()=>{try{return !!(window.AndroidApp&&window.AndroidApp.isNative&&window.AndroidApp.isNative())}catch(e){return false}})();
+if(NAT)document.body.classList.add('native');
+const AKEY='sahabat-bumil-alarm-v1';
+const ADEF={on:false,voice:true,chime:true,vib:true,lead:0,name:'Tasya',voiceURI:'',rate:0.95,repeat:true,cats:{obat:true,susu:true,makan:true,aktivitas:true,cek:true}};
+let AL=JSON.parse(JSON.stringify(ADEF));try{const sv=JSON.parse(localStorage.getItem(AKEY)||'null');if(sv){Object.assign(AL,sv);AL.cats={...ADEF.cats,...(sv.cats||{})}}}catch(e){}
+const saveAL=()=>{try{localStorage.setItem(AKEY,JSON.stringify(AL))}catch(e){}if(typeof nativeSync==='function')nativeSync()};
+const NW=['nol','satu','dua','tiga','empat','lima','enam','tujuh','delapan','sembilan','sepuluh','sebelas'];
+const idNum=n=>n<12?NW[n]:n<20?NW[n-10]+' belas':(Math.floor(n/10)===1?'sepuluh':NW[Math.floor(n/10)]+' puluh')+(n%10?' '+NW[n%10]:'');
+const partOf=h=>h<4?'dini hari':h<11?'pagi':h<15?'siang':h<19?'sore':'malam';
+const timeWords=(h,m)=>`jam ${idNum(h%12||12)}${m?` lewat ${idNum(m)} menit`:''} ${partOf(h)}`;
+const TZ=(()=>{try{return Intl.DateTimeFormat().resolvedOptions().timeZone||''}catch(e){return ''}})();
+const tzLabel=()=>{const z={'Asia/Jakarta':'WIB','Asia/Pontianak':'WIB','Asia/Makassar':'WITA','Asia/Jayapura':'WIT'}[TZ];if(z)return `${z} · ${TZ}`;const o=-new Date().getTimezoneOffset();return `UTC${o>=0?'+':'−'}${pad(Math.floor(Math.abs(o)/60))}:${pad(Math.abs(o)%60)}${TZ?' · '+TZ:''}`};
+let lastRows=[];
+const rowId=x=>m2t(x.t)+x.title;
+const cleanTitle=t=>t.replace(/\s*\(\d+ dari \d+\)/,'').replace(/\s*\((bila|sesuai)[^)]*\)/g,'').trim();
+function phrase(x){
+ const t=cleanTitle(x.title);if(x.k==='obat'||x.k==='susu')return 'minum '+t;
+ const L=t.toLowerCase(),M=[['bangun','bangun dan minum dua gelas air putih'],['sarapan','sarapan'],['selingan','makan selingan'],['makan siang','makan siang'],['makan malam','makan malam'],['istirahat','istirahat siang'],['jalan kaki','jalan kaki atau senam hamil'],['tidur','tidur'],['hitung gerakan','menghitung gerakan janin'],['cek gula','cek gula darah']];
+ const f=M.find(m=>L.startsWith(m[0]));return f?f[1]:L;
+}
+const joinID=a=>a.length<2?a[0]:a.slice(0,-1).join(', ')+' dan '+a.at(-1);
+function speechFor(list,now,lead,missed){
+ const name=(AL.name||'Tasya').trim(),ph=joinID([...new Set(list.map(phrase))]),at=list[0].t;
+ const nowW=timeWords(now.getHours(),now.getMinutes());
+ let s=missed?`${name}, pengingat terlewat. Seharusnya ${ph} pada ${timeWords(Math.floor(at/60),at%60)}. Sekarang sudah ${nowW}.`
+  :lead>0?`${name}, ${idNum(lead)} menit lagi waktunya ${ph}, pada ${timeWords(Math.floor(at/60),at%60)}. Sekarang sudah ${nowW}.`
+  :`${name}, waktunya ${ph}. Sekarang sudah ${nowW}.`;
+ const menu=list.map(x=>(x.body.match(/Menu pilihan Anda:<\/b>\s*([^.<]+)/)||[])[1]).filter(Boolean);
+ if(menu.length)s+=` Menu pilihan: ${menu.join(', ')}.`;
+ return s;
+}
+/* suara */
+let VOICES=[];
+const loadVoices=()=>{try{VOICES=speechSynthesis.getVoices().filter(v=>/^(id|in)([-_]|$)/i.test(v.lang))}catch(e){VOICES=[]}renderVoiceSel()};
+if(!NAT&&'speechSynthesis' in window){try{loadVoices();speechSynthesis.addEventListener('voiceschanged',loadVoices)}catch(e){}}
+const FEM=/female|wanita|perempuan|damayanti|gadis|ayu|sari|siti|dewi|google/i;
+function pickVoice(){if(AL.voiceURI){const v=VOICES.find(v=>v.voiceURI===AL.voiceURI);if(v)return v}return VOICES.find(v=>FEM.test(v.name))||VOICES[0]||null}
+let TTS=null;(async()=>{try{TTS=window.claude&&window.claude.use?await window.claude.use('tts'):null}catch(e){TTS=null}})();
+function say(text){
+ if(!AL.voice)return;
+ if(NAT){try{AndroidApp.speak(text,AL.voiceURI||'',AL.rate)}catch(e){}return}
+ const v=pickVoice();
+ if(!v&&TTS){TTS.speak(text,{voice:'airy',language:'id',rate:AL.rate}).catch(()=>{});return}
+ try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='id-ID';if(v)u.voice=v;u.rate=AL.rate;u.pitch=1.15;speechSynthesis.speak(u)}catch(e){}
+}
+let ACTX=null;
+function chime(){if(!AL.chime)return;try{ACTX=ACTX||new (window.AudioContext||window.webkitAudioContext)();if(ACTX.state==='suspended')ACTX.resume();const t0=ACTX.currentTime+.05;
+ [[784,0],[988,.2],[1319,.4],[988,1],[1319,1.2],[1568,1.4]].forEach(([f,d])=>{const o=ACTX.createOscillator(),g=ACTX.createGain();o.type='sine';o.frequency.value=f;g.gain.setValueAtTime(0,t0+d);g.gain.linearRampToValueAtTime(.4,t0+d+.02);g.gain.exponentialRampToValueAtTime(.001,t0+d+.6);o.connect(g);g.connect(ACTX.destination);o.start(t0+d);o.stop(t0+d+.65)})}catch(e){}}
+const vibrate=()=>{if(!AL.vib)return;try{navigator.vibrate&&navigator.vibrate([500,250,500,250,500])}catch(e){}};
+/* mesin alarm */
+const fkey=()=>'sb-fired-'+iso(today());
+let FIRED={};const loadFired=()=>{try{FIRED=JSON.parse(localStorage.getItem(fkey())||'{}')}catch(e){FIRED={}}};loadFired();
+const saveFired=()=>{try{localStorage.setItem(fkey(),JSON.stringify(FIRED))}catch(e){}};
+let lastTick=Date.now(),lastDay=iso(today()),SNOOZE=[],CUR=null,repT=null;
+const nowMin=d=>d.getHours()*60+d.getMinutes();
+function dueRows(){return lastRows.filter(x=>AL.cats[x.k]!==false)}
+function tick(){
+ const now=new Date();const day=iso(today());
+ if(day!==lastDay){lastDay=day;loadFired();renderAll()}
+ updClock(now);
+ if(!AL.on||NAT){lastTick=Date.now();return}
+ const nm=nowMin(now),gap=Date.now()-lastTick;
+ const fromM=gap>90000?Math.max(0,nm-60):nm-1;
+ const due=[];let missed=false;
+ dueRows().forEach(x=>{const at=x.t-AL.lead,k=rowId(x)+'|'+AL.lead;if(at>fromM&&at<=nm&&!FIRED[k]){due.push(x);FIRED[k]=1;if(at<nm-1)missed=true}});
+ const sz=SNOOZE.filter(s=>s.until<=Date.now());SNOOZE=SNOOZE.filter(s=>s.until>Date.now());
+ lastTick=Date.now();
+ if(due.length){saveFired();fire(due,now,AL.lead,missed)}
+ else if(sz.length){fire(sz.flatMap(s=>s.rows),now,0,false)}
+}
+function fire(list,now,lead,missed){
+ CUR={list,lead,missed};const text=speechFor(list,now,lead,missed);
+ const el=document.getElementById('alarm');
+ document.getElementById('al-clock').textContent=`${pad(now.getHours())}:${pad(now.getMinutes())}`;
+ document.getElementById('al-kind').textContent=missed?'Pengingat terlewat':lead>0?`${lead} menit lagi · ${m2t(list[0].t)}`:'Waktunya sekarang';
+ document.getElementById('al-title').textContent=joinID(list.map(x=>cleanTitle(x.title)));
+ document.getElementById('al-list').innerHTML=list.map(x=>`<li><b>${m2t(x.t)}</b> ${esc(x.title)}</li>`).join('');
+ document.getElementById('al-say').textContent='“'+text+'”';
+ el.hidden=false;document.body.classList.add('alarming');
+ chime();vibrate();setTimeout(()=>say(text),AL.chime?2000:0);
+ clearTimeout(repT);if(AL.repeat){let n=0;const rep=()=>{if(el.hidden||n>=2)return;n++;chime();vibrate();setTimeout(()=>say(text),2000);repT=setTimeout(rep,60000)};repT=setTimeout(rep,60000)}
+}
+function closeAlarm(){document.getElementById('alarm').hidden=true;document.body.classList.remove('alarming');clearTimeout(repT);try{speechSynthesis.cancel()}catch(e){}try{TTS&&TTS.stop()}catch(e){}}
+document.getElementById('al-done').onclick=()=>{if(CUR){const dk='sb-done-'+iso(today());let d={};try{d=JSON.parse(localStorage.getItem(dk)||'{}')}catch(e){}CUR.list.forEach(x=>d[rowId(x)]=true);try{localStorage.setItem(dk,JSON.stringify(d))}catch(e){}}closeAlarm();renderAll()};
+document.getElementById('al-snooze').onclick=()=>{if(CUR)SNOOZE.push({until:Date.now()+10*60000,rows:CUR.list});closeAlarm();renderAlarm()};
+document.getElementById('al-close').onclick=closeAlarm;
+/* panel */
+function nextAlarm(now){const nm=nowMin(now);const r=dueRows().map(x=>({x,at:x.t-AL.lead})).filter(o=>o.at>nm).sort((a,b)=>a.at-b.at);return r[0]||null}
+function updClock(now){const c=document.getElementById('al-now');if(c)c.textContent=`${pad(now.getHours())}:${pad(now.getMinutes())}:${pad(now.getSeconds())}`;
+ const n=document.getElementById('al-next'),h=document.getElementById('hdr-alarm');
+ if(!AL.on){if(n)n.textContent='Alarm belum aktif.';if(h)h.textContent='';return}
+ const nx=nextAlarm(now);if(!nx){if(n)n.textContent='Tidak ada alarm lagi hari ini.';if(h)h.textContent='Alarm aktif';return}
+ const left=nx.at-nowMin(now),txt=`${m2t(nx.at)} · ${cleanTitle(nx.x.title)}`;
+ if(n)n.textContent=`Berikutnya ${txt} (${left>=60?Math.floor(left/60)+' jam ':''}${left%60} menit lagi)`;
+ if(h)h.textContent=`Alarm aktif · berikutnya ${m2t(nx.at)}`;
+}
+function renderVoiceSel(){const s=document.getElementById('al-voice');if(!s)return;
+ s.innerHTML=`<option value="">Otomatis (suara wanita Indonesia bila ada)</option>`+VOICES.map(v=>`<option value="${esc(v.voiceURI)}" ${v.voiceURI===AL.voiceURI?'selected':''}>${esc(v.name)} (${esc(v.lang)})</option>`).join('');
+ const w=document.getElementById('al-voice-note');if(w)w.textContent=VOICES.length?`${VOICES.length} suara Bahasa Indonesia ditemukan di HP ini.`:'Suara Bahasa Indonesia belum ditemukan di HP ini. Pasang lewat Setelan HP › Bahasa & masukan › Output teks-ke-ucapan › Google › Bahasa Indonesia, lalu buka ulang aplikasi.'}
+function renderAlarm(){
+ const b=document.getElementById('al-toggle');b.textContent=AL.on?'Alarm aktif · matikan':'Aktifkan alarm suara';b.classList.toggle('ghost',AL.on);
+ document.getElementById('al-tz').textContent=tzLabel();
+ ['voice','chime','vib','repeat'].forEach(k=>{const e=document.getElementById('al-sw-'+k);if(e)e.checked=!!AL[k]});
+ Object.keys(ADEF.cats).forEach(k=>{const e=document.getElementById('alc-'+k);if(e)e.checked=AL.cats[k]!==false});
+ const nm=document.getElementById('al-name');if(document.activeElement!==nm)nm.value=AL.name;
+ document.getElementById('al-lead').value=String(AL.lead);document.getElementById('al-rate').value=String(AL.rate);
+ const rows=dueRows();document.getElementById('al-list-all').innerHTML=rows.map(x=>`<li><b>${m2t(x.t-AL.lead)}</b> ${esc(cleanTitle(x.title))}</li>`).join('');
+ document.getElementById('al-count').textContent=`${rows.length} alarm per hari`;
+ updClock(new Date());
+ nativeSync();renderNative();
+}
+document.getElementById('al-toggle').onclick=()=>{AL.on=!AL.on;saveAL();lastTick=Date.now();
+ if(AL.on){chime();say(`${AL.name||'Tasya'}, alarm panduan kehamilan sudah aktif. Sekarang ${timeWords(new Date().getHours(),new Date().getMinutes())}.`)}renderAlarm()};
+document.getElementById('al-test').onclick=()=>{if(NAT){const now=new Date();const nx=nextAlarm(now);const row=nx?nx.x:{t:nowMin(now),title:'Susu ibu hamil',k:'susu',body:''};const r2={...row,t:nowMin(now)};try{AndroidApp.testAlarm(cleanTitle(r2.title),speechFor([r2],now,0,false))}catch(e){}return}const now=new Date();const nx=nextAlarm(now);const row=nx?nx.x:{t:nowMin(now),title:'Susu ibu hamil',k:'susu',body:''};fire([{...row,t:nowMin(now)}],now,0,false)};
+['voice','chime','vib','repeat'].forEach(k=>document.getElementById('al-sw-'+k).onchange=e=>{AL[k]=e.target.checked;saveAL()});
+Object.keys(ADEF.cats).forEach(k=>document.getElementById('alc-'+k).onchange=e=>{AL.cats[k]=e.target.checked;saveAL();renderAlarm()});
+document.getElementById('al-name').oninput=e=>{AL.name=e.target.value;saveAL()};
+document.getElementById('al-lead').onchange=e=>{AL.lead=+e.target.value;saveAL();renderAlarm()};
+document.getElementById('al-rate').onchange=e=>{AL.rate=+e.target.value;saveAL()};
+document.getElementById('al-voice').onchange=e=>{AL.voiceURI=e.target.value;saveAL();say(`Halo ${AL.name||'Tasya'}, ini suara pengingat Anda.`)};
+let WL=null;document.getElementById('al-wake').onclick=async e=>{const b=e.target;try{if(WL){await WL.release();WL=null;b.textContent='Jaga layar tetap menyala';return}WL=await navigator.wakeLock.request('screen');b.textContent='Layar dijaga menyala · matikan';WL.addEventListener('release',()=>{WL=null;b.textContent='Jaga layar tetap menyala'})}catch(err){document.getElementById('al-wake-note').textContent='HP atau browser ini tidak mengizinkan aplikasi menjaga layar tetap menyala. Atur waktu layar mati lebih lama di Setelan HP.'}};
+document.getElementById('al-copy').onclick=async e=>{const txt=dueRows().map(x=>`${m2t(x.t-AL.lead)} ${cleanTitle(x.title)}`).join('\n');try{await navigator.clipboard.writeText(txt);e.target.textContent='Tersalin'}catch(err){e.target.textContent='Gagal menyalin; salin manual dari daftar'}setTimeout(()=>e.target.textContent='Salin daftar jam alarm',2500)};
+let natT=null,natLast='';
+function nativeSync(){if(!NAT)return;clearTimeout(natT);natT=setTimeout(()=>{try{
+ if(!AL.on){if(natLast!=='off'){AndroidApp.cancelAlarms();natLast='off'}return}
+ const g={};dueRows().forEach(x=>{const at=((x.t-AL.lead)%1440+1440)%1440;(g[at]=g[at]||[]).push(x)});
+ const endOf=x=>{const it=x.iid&&ITEMS.find(i=>i.id===x.iid);if(!it||!it.days)return 0;const d=add(parse(it.date),+it.days);return d.getTime()};
+ const list=Object.keys(g).map(Number).sort((a,b)=>a-b).map(at=>{const rows=g[at];const d=new Date();d.setHours(Math.floor(at/60),at%60,0,0);const ends=rows.map(endOf);return {m:at,title:joinID(rows.map(r=>cleanTitle(r.title))),speech:speechFor(rows,d,AL.lead,false),until:ends.includes(0)?0:Math.max(...ends)}});
+ const cfg={voice:AL.voiceURI||'',rate:AL.rate,chime:AL.chime,vib:AL.vib,repeat:AL.repeat,speak:AL.voice};
+ const sig=JSON.stringify([list,cfg]);if(sig===natLast)return;natLast=sig;
+ AndroidApp.setAlarms(JSON.stringify(list),JSON.stringify(cfg))}catch(e){}},300)}
+function renderNative(){if(!NAT)return;const box=document.getElementById('nat-perm');if(!box)return;
+ const P3=[['notificationsAllowed','openNotificationSettings','Notifikasi diizinkan'],['canExact','openExactSettings','Alarm tepat waktu'],['canFullScreen','openFullScreenSettings','Layar alarm saat HP terkunci'],['ignoringBattery','openBatterySettings','Bebas penghemat baterai']];
+ let ok=0;box.innerHTML=P3.map(([chk,op,lab],i)=>{let v=false;try{v=AndroidApp[chk]()}catch(e){}if(v)ok++;return `<div class="perm"><span>${v?'&#10003;':'&#9888;'} ${lab}</span>${v?'<span>Siap</span>':`<button type="button" data-nat="${op}">Izinkan</button>`}</div>`}).join('');
+ document.getElementById('nat-sum').textContent=`${ok} dari ${P3.length} izin siap`}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-nat]');if(b&&NAT){try{AndroidApp[b.dataset.nat]()}catch(err){}}});
+window.onNativeResume=()=>{renderNative();nativeSync()};
+window.onNativeVoices=json=>{try{const names=JSON.parse(json);VOICES=names.map(n=>({name:n,voiceURI:n,lang:'id-ID'}));renderVoiceSel()}catch(e){}};
+if(NAT){try{window.onNativeVoices(AndroidApp.voices())}catch(e){}}
+setInterval(tick,10000);setInterval(()=>updClock(new Date()),1000);
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)tick()});
+
+/* ---------- FORM & RENDER ---------- */
+const $=id=>document.getElementById('f-'+id);
+F.forEach(k=>{$(k).value=P[k]||''});
+document.getElementById('sample-note').hidden=!isSample;
+function renderAll(){const r=ev(P);beranda(r);plan(r);sched(r);renderCatat(r,lastDoses);renderAlarm()}
+let tmr;document.getElementById('form').addEventListener('input',()=>{F.forEach(k=>P[k]=$(k).value);isSample=false;document.getElementById('sample-note').hidden=true;save();clearTimeout(tmr);tmr=setTimeout(renderAll,250)});
+document.getElementById('clear').onclick=()=>{F.forEach(k=>{P[k]='';$(k).value=''});save();renderAll()};
+
+/* ---------- ROUTING ---------- */
+const V=['beranda','janin','catat','rencana','jadwal','penyakit','keluhan','tanya','sumber'];
+function route(){const h=location.hash.slice(1);const v=V.includes(h)?h:'beranda';V.forEach(x=>document.getElementById('v-'+x).classList.toggle('on',x===v));document.querySelectorAll('nav.bar a').forEach(a=>a.classList.toggle('on',a.dataset.v.split(' ').includes(v)));if(v!=='janin')stopPlay();else{if(jw==null)janin(myWeek());drawChart()}window.scrollTo(0,0)}
+document.addEventListener('click',e=>{const s=e.target.closest('.src');if(s){document.querySelectorAll('.srclist li').forEach(l=>l.classList.remove('hl'));const li=document.getElementById('src-'+s.dataset.s);if(li){li.classList.add('hl');setTimeout(()=>li.scrollIntoView({block:'center'}),50)}}});
+window.addEventListener('hashchange',route);
+renderDis();renderAll();route();
+}
+</script>
+</body>
+</html>
